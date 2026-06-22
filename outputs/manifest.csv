@@ -1,0 +1,843 @@
+split,cls,src,dst,origin,md5
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0031358.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0031358.jpg,train,0507674b48da73c477421af5ace9ff11
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0024710.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0024710.jpg,train,6affb6c2379a6b1e1fecf819cc6f5b00
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_gWKFl81gOGebKIRUWg13lgp-O7X7GXiX1IOOqXBw-f2w.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_gWKFl81gOGebKIRUWg13lgp-O7X7GXiX1IOOqXBw-f2w.jpg,train,05f3095d7126956d3868806388c60f27
+train,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0026194.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0026194.jpg,val,2466a562b6af415fe070ac131f18b416
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0014651_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014651_downsampled.jpg,val,29d98cd39199831453f4c0cbae3fb9bd
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0029500.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0029500.jpg,train,8b1d017f3b6f15e2db9b6eaa5f7d1959
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0014621_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014621_downsampled.jpg,val,f2eea81d82402039365c00ce80cea73f
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000021_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000021_downsampled.jpg,train,a982a816dceae27df0ebebd51c193ef8
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031270.jpg,data/Split_clean\train\Vascular lesion\ISIC_0031270.jpg,train,9053db8014545ff1ba0d8703230e24aa
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_27.jpg,data/Split_clean\train\Atopic Dermatitis\1_27.jpg,train,7e9b2e82712de1b96472fbffa5a40c28
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0029041.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0029041.jpg,train,0dd0ca7d0affce69c87a530cb4549a7a
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000015.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000015.jpg,val,2dd4e520499a2cbcd7f632a6558089cd
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025471.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025471.jpg,train,c61e87c8244ce4941858a90471efcd6b
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0028880.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0028880.jpg,train,3d095fb5f0bfe7ffa84459c1b316c407
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_24.jpg,data/Split_clean\train\Atopic Dermatitis\1_24.jpg,train,6e6b759f990f927245f0294494cc21d1
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0028190.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0028190.jpg,train,fc9af2ea5497d13015032b5e709c4411
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000157.jpg,data/Split_clean\train\Melanoma\ISIC_0000157.jpg,train,34af1c424e0c03f088158956313dcc85
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000031_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000031_downsampled.jpg,train,cedad94ba52b5832644ace241d046040
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_20.jpg,data/Split_clean\train\Atopic Dermatitis\2_20.jpg,train,f9b780ca54b35fca41f98fe6ae5fe9e4
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025331.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025331.jpg,train,cfe6cb3185f9a30dcadd7787b732560a
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000085_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000085_downsampled.jpg,train,92f534ac6ea5565f076f70d347137dda
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000012.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000012.jpg,train,0fcf208847ad9ee31a08afe37b727155
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014606_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014606_downsampled.jpg,train,f49ed5c53fe2b34f7247f1497398590e
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0026149.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0026149.jpg,train,126ef83cdbbfc8f1e2ef5650c977a422
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027343.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0027343.jpg,train,713ed9e9dcc0da7a00e1e19cdb2be942
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026720.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026720.jpg,train,580e80f4e74f8b10dbd7c2e637da6b7b
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0025954.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0025954.jpg,train,3bf82ec5ae051b16963d9d05ce56c665
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0029889.jpg,data/Split_clean\train\Vascular lesion\ISIC_0029889.jpg,train,b962b931d81f623830c2618f84cf1554
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014640_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014640_downsampled.jpg,train,7378b31a717dfa6584ad0af0908d7495
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000003.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000003.jpg,train,1e5a5edff0f9be5c23843c2bf8207b57
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0024904.jpg,data/Split_clean\train\Vascular lesion\ISIC_0024904.jpg,train,455587fac12d54f3d7ec28bccc1cf13a
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000095_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000095_downsampled.jpg,train,689246ea37d19d86b53df76e9b7d0bac
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0026362.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026362.jpg,val,06101cbcbdb48261569a4c9d0f9c0785
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000415_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000415_downsampled.jpg,train,6fbfcd40bab70ea8161dee34cf08d76a
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0030104.jpg,data/Split_clean\train\Vascular lesion\ISIC_0030104.jpg,train,d35eacaef9fb9f0733ce84477c389dbc
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000466.jpg,data/Split_clean\train\Melanoma\ISIC_0000466.jpg,train,9545628cba0992ddd7e8ab916e0bfc83
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_52.jpg,data/Split_clean\train\Atopic Dermatitis\1_52.jpg,train,42cda3b6b41c83d630214c159a45f312
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_63.jpg,data/Split_clean\train\Atopic Dermatitis\1_63.jpg,train,888c2e1e8e2fc2a4b8f5af929fb77182
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0015006_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0015006_downsampled.jpg,train,e3134c962f439f9d8156712278b0c5f7
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0026206.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026206.jpg,val,526b0ae16ead6fb9421f24726dc431c6
+train,Tinea Ringworm Candidiasis,data/Split_smol/val\Tinea Ringworm Candidiasis\aug_0_B9780702044496000291_f029-001-9780702044496-1.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_B9780702044496000291_f029-001-9780702044496-1.jpg,val,3fcface1af4dae9b52025ebe3ad9d016
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0027615.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0027615.jpg,train,2468426b7ebd9d614d3cf6311e71a9f2
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112113.png,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112113.png,train,8fc164d36768c3919b587dc654f74b76
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0025594.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0025594.jpg,train,2514984889847f09c9349749a465e3cc
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0027884.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0027884.jpg,train,ef05c9a48b140aceb92ef88f296634a3
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031276.jpg,data/Split_clean\train\Vascular lesion\ISIC_0031276.jpg,train,ed6e33bcad9deb44f23ad0750d860f15
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0026702.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0026702.jpg,train,04f933a406e6be8b0060992ce54cceee
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0031799.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0031799.jpg,train,7744c5c6a866f580bd0ea5e630dd9576
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0030321.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0030321.jpg,train,c05c59f05db11bad61066775996d29f7
+train,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0031443.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0031443.jpg,val,d6707468596de3c2a6f5ae19b6b59e90
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_60.jpg,data/Split_clean\train\Atopic Dermatitis\1_60.jpg,train,3d70debecc650b06d2eda19cea5065fa
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000132_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000132_downsampled.jpg,train,16265cc24b2fcb5f6f45350c1f3bbfa3
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_pha-259018.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_pha-259018.jpg,train,b7c11f89139973e0107246d1689c4e71
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000146_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000146_downsampled.jpg,train,11d3316fc27e21cba9cc31a2bb908b05
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0024579.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0024579.jpg,train,6f1e69ccf6b00c1a39bd79b6edb415cc
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000134_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000134_downsampled.jpg,train,b46e6dc9ebd84818c9bbdfcdac39798a
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0026467.jpg,data/Split_clean\train\Vascular lesion\ISIC_0026467.jpg,train,d96e5064d856e7bdb546029e3fdeb979
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112208.png,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112208.png,train,553cf1b2aebe1c936d303cb795771dca
+train,Melanoma,data/Split_smol/val\Melanoma\ISIC_0011112.jpg,data/Split_clean\train\Melanoma\ISIC_0011112.jpg,val,8aa156f49b0109f86cef14b2bf6986a8
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0030757.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0030757.jpg,train,3777e86c31932e600c8d95c99b189996
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000171.jpg,data/Split_clean\train\Melanoma\ISIC_0000171.jpg,train,3655b1eacbf270d8ac1677f00a6691d0
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_82.jpg,data/Split_clean\train\Atopic Dermatitis\1_82.jpg,train,514a20c1377f7d980a32aeda9bed5ae0
+train,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0030242.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0030242.jpg,val,b2eb76bbdac2aaa4232a9246679f60aa
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000058_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000058_downsampled.jpg,val,f0505334c960bda388b44e5ff8404b89
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025321.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025321.jpg,train,a9b47edca3519569c8dc313418407439
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0033256.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0033256.jpg,train,3d23dcd5d805f6f9d08df845a84c448c
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0031257.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0031257.jpg,train,e1006d7fcd8a03ab229e5539b8b2b78c
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000079_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000079_downsampled.jpg,train,6edb1397c7337b1ed73f65752a4ea042
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0031002.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0031002.jpg,train,1ef2bc8f98c0eaaee690a390b851ae0f
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0033554.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0033554.jpg,train,a0e091617b18b78d85d526f4a0de1358
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0031430.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0031430.jpg,train,70138c90855fdb5753e60d2ee09a75ac
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Direct-microscopic-examination-revealed-endothrix-infection-with-chains-of-conidia-in-and_Q320.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Direct-microscopic-examination-revealed-endothrix-infection-with-chains-of-conidia-in-and_Q320.jpg,train,2cfec9a1e058bb855c5e93077ede802b
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0026490.jpg,data/Split_clean\train\Vascular lesion\ISIC_0026490.jpg,train,f5d9658cf41f002c971ebea9460b45e2
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027719.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0027719.jpg,train,d616ed68abb9d2d9ef1d2d8903b475f4
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000393_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000393_downsampled.jpg,train,05003423c16a195f445168ab252869be
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026138.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026138.jpg,train,ff80876f2506f1293982973310c2f53e
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000149_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000149_downsampled.jpg,train,7869d68ee7859e382071b56b9be345ed
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0024370.jpg,data/Split_clean\train\Vascular lesion\ISIC_0024370.jpg,train,a3805a4a496f7a3c8a03e24cf7e86c3a
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0027044.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0027044.jpg,train,e2f4d8711432bc8827c1284080b740f0
+train,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0029210.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0029210.jpg,val,038ae66ffd27c94fe074f777ff592c4b
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0026336.jpg,data/Split_clean\train\Vascular lesion\ISIC_0026336.jpg,train,f7f3773b56b0a70405aa61a4a6678337
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014616_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014616_downsampled.jpg,train,24ad31c6495a88bcaabb582bce686f7a
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014631_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014631_downsampled.jpg,train,639669cbdedab01e84781a1a48442594
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_afp20080515p1415-f2.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_afp20080515p1415-f2.jpg,train,3022f8e64edd4a180cb33ada90708d50
+train,Melanoma,data/Split_smol/val\Melanoma\ISIC_0000175.jpg,data/Split_clean\train\Melanoma\ISIC_0000175.jpg,val,e2d8e59b951ad4d788055cbafb2114fa
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0014609_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014609_downsampled.jpg,val,34c958a20dad84b50b2b6be4c2e14eb6
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025831.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025831.jpg,train,f0b9e908b8679675f693725167d041fd
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112937.png,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112937.png,train,986c500d96e0e3b8f34cc600eb5d9feb
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031090.jpg,data/Split_clean\train\Vascular lesion\ISIC_0031090.jpg,train,91157b85d42173bf2339915e49c8149c
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0026629.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0026629.jpg,train,7f5fa10d9d0397a4faa2f6be45640a9b
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0024948.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0024948.jpg,train,7aa37685c6b7ccb0625e4a046bb81835
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000463_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000463_downsampled.jpg,train,89c15409b3c0dd792256a76d47b12180
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0029248.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0029248.jpg,train,648e3a0852bbc7d76f5ad3ada2b4a566
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000097_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000097_downsampled.jpg,val,9f66e42c87111f1a5390bae3ba41d702
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0027141.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0027141.jpg,train,42dd61dd7da9c4baef1c18ca2de872b7
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0026575.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0026575.jpg,train,90fb137a3fd337afa6d3ee8f162df356
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014608_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014608_downsampled.jpg,train,3beda91f8def0f7e7186161a74a5048d
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0028680.jpg,data/Split_clean\train\Vascular lesion\ISIC_0028680.jpg,train,b333b842fd988b5c6dc9102eb3d48a08
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027231.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0027231.jpg,train,a32c8acfa7579158f2b3bbe3203005f6
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0031108.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0031108.jpg,train,672e01d6a429e894874742eb9d1fd62d
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014639_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014639_downsampled.jpg,train,b746870a06a114bb2b893c6a26162c83
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_80.jpg,data/Split_clean\train\Atopic Dermatitis\1_80.jpg,train,221a0ce8c53e3ebc61ed2a0fcd3de4e3
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0026522.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026522.jpg,val,f3b2138ef1a40fda1ebc9bf1f263cb45
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_45.jpg,data/Split_clean\train\Atopic Dermatitis\1_45.jpg,train,7860a8c7b0944adfe3ef971298943cfe
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000121_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000121_downsampled.jpg,train,0b3a68f657c450ec89a236363dea43a9
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028335.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0028335.jpg,train,6434b553d59f0db38aff6bde424f072a
+train,Melanoma,data/Split_smol/val\Melanoma\ISIC_0009868.jpg,data/Split_clean\train\Melanoma\ISIC_0009868.jpg,val,5fe3dfe2ab78ec2e1e5fe9aa2e55ae64
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0024539.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0024539.jpg,train,b89fbef1f65e7e0396f761d34dbe42c2
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0032468.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0032468.jpg,train,75cc0ff9d0f7d09619653d7aa6378029
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014630_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014630_downsampled.jpg,train,7e6a57e3488ee058af4a7692aa87cb20
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0027303.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0027303.jpg,val,21904ae6bd438d8bab9ffa8b34a78800
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0027269.jpg,data/Split_clean\train\Vascular lesion\ISIC_0027269.jpg,train,c2330bc7b001c136d6eda4b72903591d
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014573_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014573_downsampled.jpg,train,36a8f3d1484763baad284f19148303d8
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0028735.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0028735.jpg,train,919b1fcc037c0b1349fe22adcb0dd9b3
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112650.png,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112650.png,train,543f28c3971c8f775945f9f745b4199a
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014600_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014600_downsampled.jpg,train,79956efca4a09a91f6485dfb5ba05368
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000299.jpg,data/Split_clean\train\Melanoma\ISIC_0000299.jpg,train,34b9970bbd5a9177629d2cd2e4c10749
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014644_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014644_downsampled.jpg,train,26bbb287cddde02cc683a43f1bf970b6
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0029052.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0029052.jpg,train,b2f1853f55960025fa83e247552618f6
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028872.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0028872.jpg,train,f0f6de9881f44f4cd315b39bc6f0da58
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000148_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000148_downsampled.jpg,train,435fd314f9ef820ac5e558c313e41388
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0029486.jpg,data/Split_clean\train\Vascular lesion\ISIC_0029486.jpg,train,0f90e2e6c2d7cfab2b8736407ed48067
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\15997525228_30a0f1256f_z.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\15997525228_30a0f1256f_z.jpg,train,d8b0e4843cb21de23b0114d3869507c0
+train,Melanoma,data/Split_smol/val\Melanoma\ISIC_0009910.jpg,data/Split_clean\train\Melanoma\ISIC_0009910.jpg,val,84bbda29eee49e161e8c3594e433e1a4
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0024946.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0024946.jpg,val,6d6e3c6bb237f2c1be323933093f3257
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0030344.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0030344.jpg,train,9270d4f83c9b809789dd5a86003b4535
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Daad-khujli-kya-hai-or-daad-ka-treatment-ilaj-in-Hindi.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Daad-khujli-kya-hai-or-daad-ka-treatment-ilaj-in-Hindi.jpg,train,ce5b1e1c813e05ac46b3f8b6ca5824f9
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025358.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025358.jpg,train,dbcec0e9f8fcb077a8fe25fc4df55f5d
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0030579.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0030579.jpg,train,f0460653fe55712e6a1887644e31c9ea
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000122_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000122_downsampled.jpg,train,890ea60529de00519fcb5c15c7bc61be
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0027159.jpg,data/Split_clean\train\Vascular lesion\ISIC_0027159.jpg,train,f9bffdb851639e4c6b7e663bbc5e9d5a
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0026457.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0026457.jpg,train,f4d202b4aca58697bedc09a5d7d3b408
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0026626.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0026626.jpg,train,e4897bd14f781db74fa52db712e68abf
+train,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0029915.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0029915.jpg,val,4dc9103abda51d321eb593e7f4d2a90b
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000013.jpg,data/Split_clean\train\Melanoma\ISIC_0000013.jpg,train,f17d7dca6de3dc113cb7b24a56e12b8b
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000071.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000071.jpg,val,3969e66d87d9b5b1c6a55ad8db6f0bbd
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0029133.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0029133.jpg,train,00da4f025fd82818eff406746115c841
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000037_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000037_downsampled.jpg,train,5752b14443fa8be34a81ef0508c18761
+train,Melanoma,data/Split_smol/val\Melanoma\ISIC_0010240.jpg,data/Split_clean\train\Melanoma\ISIC_0010240.jpg,val,a638df86e1e9e53b59f17e829d632c7e
+train,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0029297.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0029297.jpg,val,f4dd6a151699ec49fa1b740a66f30fa3
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_53.jpg,data/Split_clean\train\Atopic Dermatitis\1_53.jpg,train,c256709c48ccd5c46da7f1001665b6f0
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0029099.jpg,data/Split_clean\train\Vascular lesion\ISIC_0029099.jpg,train,03b7d63ca4527de5a5773d3bb609c59b
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0025314.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0025314.jpg,train,bad23589a4fc3c4734114d46aaff364b
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000075.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000075.jpg,val,d926a1c19870b3584f1bfc2a33307d1b
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0026327.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026327.jpg,val,d0349235a3b1412d0eb1ceb6978fb5ab
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0024318.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0024318.jpg,train,47a378062dac94b3b4a79f60e3574271
+train,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0024867.jpg,data/Split_clean\train\Vascular lesion\ISIC_0024867.jpg,val,704351cad4bc844844dd3a0f495c9446
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000082_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000082_downsampled.jpg,train,d9e45ee59dcd03d268c1e96e9c38d398
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0028885.jpg,data/Split_clean\train\Vascular lesion\ISIC_0028885.jpg,train,027b1c0154abb391df105ff1f9479b09
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0029827.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0029827.jpg,train,e1e0e6f933ef6f513dfe86265bc5e9e6
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_49.jpg,data/Split_clean\train\Atopic Dermatitis\1_49.jpg,train,34006bf88d9fcb17bf25f7c44aec37fb
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000139_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000139_downsampled.jpg,train,b3039a14f6f03971a145aa2d7455e3f0
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000482.jpg,data/Split_clean\train\Melanoma\ISIC_0000482.jpg,train,5c89b54c4be988fa61f7fc60b5b9ee85
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000000.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000000.jpg,train,6c96feb5cd287278233878ba356755e9
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_15.jpg,data/Split_clean\train\Atopic Dermatitis\2_15.jpg,train,bfd1b17ed41e1f3f603a20a20775af1f
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014654_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014654_downsampled.jpg,train,b269c3b37cf3b4ab29c265d03944ce22
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000487.jpg,data/Split_clean\train\Melanoma\ISIC_0000487.jpg,train,8f1766804ed94fcfc4516526e8dce201
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_7.jpg,data/Split_clean\train\Atopic Dermatitis\2_7.jpg,train,e4dc55eac0d6893a08805857bd258bc2
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014601_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014601_downsampled.jpg,train,f7da54734a398d42d33ac319c66f318c
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0027950.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0027950.jpg,train,3d5f32c0236230de072e1a11ee543527
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_5.jpg,data/Split_clean\train\Atopic Dermatitis\2_5.jpg,train,95cf1c293e6ca47731b46811777a9f61
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0014603_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014603_downsampled.jpg,val,968330bd51bf7445ce1fd0596b5438bd
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0027613.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0027613.jpg,train,7286889e97152a1f22bdaca84da60863
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000047_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000047_downsampled.jpg,train,d59ec3d96da878a53737154ba9f40f97
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000292.jpg,data/Split_clean\train\Melanoma\ISIC_0000292.jpg,train,d3ed694f4ce36384921bd9502740f542
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014594_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014594_downsampled.jpg,train,ce94958ed3dfd35363191f159ac09bab
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0024925.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0024925.jpg,train,b74862ff72ca54e18434182059903046
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0030882.jpg,data/Split_clean\train\Vascular lesion\ISIC_0030882.jpg,train,9b15b2c2403a45af20b16baf9f30a9eb
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000301.jpg,data/Split_clean\train\Melanoma\ISIC_0000301.jpg,train,8528285156436739f072b9115c87b21e
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014572_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014572_downsampled.jpg,train,768197fccac7dcc799390ce68ba6aa31
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0027385.jpg,data/Split_clean\train\Vascular lesion\ISIC_0027385.jpg,train,1326f73891df98609a15997594b3deaf
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_10.jpg,data/Split_clean\train\Atopic Dermatitis\2_10.jpg,train,e128877bb0a799ac7a89cdc13f5b66f0
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014793_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014793_downsampled.jpg,train,14ffa966b5b7d3487d70a6127c4c9d54
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031648.jpg,data/Split_clean\train\Vascular lesion\ISIC_0031648.jpg,train,2ed95d553d767bd942422cd638561ab2
+train,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0026876.jpg,data/Split_clean\train\Vascular lesion\ISIC_0026876.jpg,val,442c263f8b5bae61f301de7b4cfc0a05
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014587_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014587_downsampled.jpg,train,c4a340b544d884e58680aec60eab14e4
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0029177.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0029177.jpg,train,d80d6bde2d2fdbe86baf1249f6c68767
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000108_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000108_downsampled.jpg,train,a9818c3a830aab31b49a2300d8c57e04
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000065_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000065_downsampled.jpg,val,cfe37446f40abb5e55a64a23c4caeb97
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0025668.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0025668.jpg,train,ecaa053a1444146bd8448eef7257f0ff
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0030142.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0030142.jpg,train,d58d9765ec85318e3a4defb85bc1dc03
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0014605_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014605_downsampled.jpg,val,8664f936ace0adc70417cb3de7e0d0c4
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000096_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000096_downsampled.jpg,train,4be18dbf94285a4af1c2c9b7dd522f2f
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014596_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014596_downsampled.jpg,train,3e3c050e36d7640df088bfafed37395f
+train,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0025803.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0025803.jpg,val,cfe6a667733f27608757ec66c15a0af3
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014811_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014811_downsampled.jpg,train,9f3ea9345de411e1df75dd43a0867c74
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0032941.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0032941.jpg,train,83220616950659373666863f5a6d1129
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_81.jpg,data/Split_clean\train\Atopic Dermatitis\1_81.jpg,train,4312d84f36d45ba9fd21018c74cad79f
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000282.jpg,data/Split_clean\train\Melanoma\ISIC_0000282.jpg,train,9057ec48fd25749ba1ce382896d8af80
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014620_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014620_downsampled.jpg,train,4691b65e945ab1ab032f906e5a713234
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0025948.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025948.jpg,val,f2e543394a40ad3ccfa34035f900baee
+train,Melanoma,data/Split_smol/val\Melanoma\ISIC_0011130.jpg,data/Split_clean\train\Melanoma\ISIC_0011130.jpg,val,b9c6c559dd4a2f793a40e66b8d7efcda
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000089_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000089_downsampled.jpg,train,fd03a6d5c9549f97bd1cdbe474af0821
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0014613_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014613_downsampled.jpg,val,b29528491b34e4952f2116ab50fcbe97
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0032247.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0032247.jpg,train,546fd71c6e35d90cd51460dbdda64910
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0027536.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0027536.jpg,train,853b242e20c5b1543306bfe805b656a6
+train,Tinea Ringworm Candidiasis,"data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_300px-Ringworm_on_the_arm,_or_tinea_corporis_due_to_Trichophyton_mentagrophytes_PHIL_2938_lores.jpg","data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_300px-Ringworm_on_the_arm,_or_tinea_corporis_due_to_Trichophyton_mentagrophytes_PHIL_2938_lores.jpg",train,a79dfa8a9d6a9a3d9ed5cacaed6dbdfd
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0026525.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0026525.jpg,train,6bb5cd07236914493d72160a55a174c7
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\afp20080515p1415-f2.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\afp20080515p1415-f2.jpg,train,ab9b40e4c293e1a1dc80d7c3897d08d5
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000133_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000133_downsampled.jpg,train,bda64bd94a56d6a50d76583e51b329c8
+train,Tinea Ringworm Candidiasis,data/Split_smol/val\Tinea Ringworm Candidiasis\aug_0_jot96pzvsem71.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_jot96pzvsem71.jpg,val,c92f2b2af717e7042f5f125dd68f1b3f
+train,Melanoma,data/Split_smol/val\Melanoma\ISIC_0010054.jpg,data/Split_clean\train\Melanoma\ISIC_0010054.jpg,val,0528fee954ba2a56d4b6e9fad1fc4a07
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\148018-1.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\148018-1.jpg,train,1f6f843ba711121d928f7953acf37157
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0024402.jpg,data/Split_clean\train\Vascular lesion\ISIC_0024402.jpg,train,1ed7bff9d66d2f989ac405ba62a3583d
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028132.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0028132.jpg,train,4cdebd75ac03eadb850ae1e0f5a8b1aa
+train,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0031103.jpg,data/Split_clean\train\Vascular lesion\ISIC_0031103.jpg,val,8f8dd7cb992e913602a0cba0cb543eaa
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0027447.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0027447.jpg,train,419fff7d7cd04bb43e78928d51af089e
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_23.jpg,data/Split_clean\train\Atopic Dermatitis\1_23.jpg,train,cc4d853b5d76c422712e2a21bbb419f4
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000174.jpg,data/Split_clean\train\Melanoma\ISIC_0000174.jpg,train,1dd9e354135d40f8f3a6b64ab16dc13d
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0032410.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0032410.jpg,train,a7d30dca6623fc905356dc97fff64da7
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_78.jpg,data/Split_clean\train\Atopic Dermatitis\1_78.jpg,train,d41ac999942786e6372adea673015646
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0025911.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0025911.jpg,train,f5182e01c5ce12611f09dbfa679297b7
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014625_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014625_downsampled.jpg,train,7c9f42a8f34b9897e7684118cb872405
+train,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0032545.jpg,data/Split_clean\train\Vascular lesion\ISIC_0032545.jpg,val,fd42ea0e207b3b2038399caac4bb9175
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000281.jpg,data/Split_clean\train\Melanoma\ISIC_0000281.jpg,train,16b3f34c68dda31e63f5c5837bf3c146
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000044_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000044_downsampled.jpg,train,93cdaac3f7290e5d15031534ea323403
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0032613.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0032613.jpg,train,ae8fff3d9ce6dd03bd3d92c26747004f
+train,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0026473.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0026473.jpg,val,ef9a8d8cb406cba02c148ecd9e18aef1
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0015062_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0015062_downsampled.jpg,train,aa87ee3c5661661de1090cf258f3767e
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0030011.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0030011.jpg,train,13ac04e188412d33be364a06885d6441
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014577_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014577_downsampled.jpg,train,9c1604288b307fe968f076d58cae4ef0
+train,Tinea Ringworm Candidiasis,"data/Split_smol/train\Tinea Ringworm Candidiasis\300px-Ringworm_on_the_arm,_or_tinea_corporis_due_to_Trichophyton_mentagrophytes_PHIL_2938_lores.jpg","data/Split_clean\train\Tinea Ringworm Candidiasis\300px-Ringworm_on_the_arm,_or_tinea_corporis_due_to_Trichophyton_mentagrophytes_PHIL_2938_lores.jpg",train,71197bc368c638d3fe5cc50c41e7abec
+train,Melanoma,data/Split_smol/val\Melanoma\ISIC_0000469.jpg,data/Split_clean\train\Melanoma\ISIC_0000469.jpg,val,275cd9d966bc6264248b068e1b1531ae
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028644.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0028644.jpg,train,6cae2185a923b17482a2164a8a0df46c
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\148018.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\148018.jpg,train,43d1769bbb7086abb1a6aa222c76f3f8
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000173.jpg,data/Split_clean\train\Melanoma\ISIC_0000173.jpg,train,8b06082699717e09a0955cdd61fe1de8
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025612.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025612.jpg,train,51af47f121595eb5c8db60976547e961
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000060_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000060_downsampled.jpg,train,11b7682fcea64de54d5063f1938c796a
+train,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0030555.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0030555.jpg,val,829517b72bfe5c3f87c93196ca202fd6
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000167.jpg,data/Split_clean\train\Melanoma\ISIC_0000167.jpg,train,f6d13cf7f2e001b1aaccb02307d4e3ca
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025578.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025578.jpg,train,4ab96adc1a504d940f085bf16259e053
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000109_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000109_downsampled.jpg,train,e230ff0e5152b3bcc46a17a3e5fcbce5
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_76.jpg,data/Split_clean\train\Atopic Dermatitis\1_76.jpg,train,dac7b76f8259a786bb688a5e7b589113
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0030408.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0030408.jpg,train,2b21f6adbd4a2a6481fcfc9d9a7ee26f
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014806_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014806_downsampled.jpg,train,13e6ba7514d256e8865136d1fde56ff8
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000150_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000150_downsampled.jpg,train,b2914d3683f1484584421d5f61d2e887
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0028941.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0028941.jpg,train,9305035f28a95b54fab7356be40f5cfb
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025249.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025249.jpg,train,425862aaf3b7584b6e4f7c7a63ceb402
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000413_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000413_downsampled.jpg,train,01abc44703f1dbbc7629cd2cc124f86b
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000036_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000036_downsampled.jpg,train,f245f1308c3adf5e8f6f641000f261bc
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014804_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014804_downsampled.jpg,train,805704283c83a1b8e427bf5734b57142
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_67.jpg,data/Split_clean\train\Atopic Dermatitis\1_67.jpg,train,d6b6f9e8175fb3e91fe5ea303f1abd1b
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_nejmicm1013871_f1.jpeg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_nejmicm1013871_f1.jpeg,train,05498cf534079c0d1450ac689d37a295
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_article_2083_cover_en_US.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_article_2083_cover_en_US.jpg,train,758c7ca9b6af2eba26b97cee6754588b
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000151_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000151_downsampled.jpg,train,8d9a6c8cb25ca9b2451bd82e90d24476
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000303.jpg,data/Split_clean\train\Melanoma\ISIC_0000303.jpg,train,95277a3b9214674478aef209527f22b3
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0030283.jpg,data/Split_clean\train\Vascular lesion\ISIC_0030283.jpg,train,ed782cf0d52245fe65b9c3b5e221bcae
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028231.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0028231.jpg,train,391ba4641637e763ba3ff805d9253182
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000390_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000390_downsampled.jpg,train,12d52e34a1259892672757635d9b0ffc
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026411.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026411.jpg,train,fbe4427d53c9d47c5cd5a693f3e2acdf
+train,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0029967.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0029967.jpg,val,c5d35edb6d6999e08862c09be3d47033
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0015233_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0015233_downsampled.jpg,val,c7c5c106a60b334896bf98de31b33118
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000023_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000023_downsampled.jpg,train,ed41f18512fcf10f1310c6d6d1dd63a7
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000285.jpg,data/Split_clean\train\Melanoma\ISIC_0000285.jpg,train,499f15bf7d7fdfca64cf74f33b903d34
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0027672.jpg,data/Split_clean\train\Vascular lesion\ISIC_0027672.jpg,train,1444ae63de2d675271d667faaa9676a2
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000410_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000410_downsampled.jpg,train,664f81baa7f25a82621af82cdc156855
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0026132.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026132.jpg,val,3729cef904df72e11a99f14715a15c73
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112945.png,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112945.png,train,472ccbdb93e160248dd9f0f64f69807d
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0015032_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0015032_downsampled.jpg,train,df1a5390dde6c419b090dbc72352dcf7
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000314.jpg,data/Split_clean\train\Melanoma\ISIC_0000314.jpg,train,03e2b1de126b2b63c02c3b5012d2d359
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_9.jpg,data/Split_clean\train\Atopic Dermatitis\2_9.jpg,train,a8fd015d6d00d71b873a58d6d3de56f4
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0029043.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0029043.jpg,train,e582d2decd51486de4979fbc1496b960
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000119_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000119_downsampled.jpg,train,f0eaccdee3f9d7a94d60e3a88702ffee
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025130.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025130.jpg,train,6d940f705bb5e0bb34fdc2eb9be4f7b8
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014819_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014819_downsampled.jpg,train,b2168958be8fed5b8b7988e75a37d1fc
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0024386.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0024386.jpg,train,19d4ceb1207da6b9637d9e123c193ceb
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_16.jpg,data/Split_clean\train\Atopic Dermatitis\1_16.jpg,train,989acfbd9b54552537c518a24079ef92
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000055_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000055_downsampled.jpg,train,9e592a542c5253d46e2ab215b3c3cc43
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000051_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000051_downsampled.jpg,train,ff1e51b8982f7ac99b625329d7bddadb
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026203.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026203.jpg,train,7362e79210b7d12eda81df226f3b6cc5
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0014619_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014619_downsampled.jpg,val,f781796a9b4b15200697611ab81634b6
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026014.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026014.jpg,train,8652c1c151ca435d48d573117405971d
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112150.png,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112150.png,train,0d126a02ad46d6a151d8413b64ece506
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025707.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025707.jpg,train,dd671c13feec3424ad33c3c39ad36adb
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000156_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000156_downsampled.jpg,train,d41048c6483a4e90353d7e2ef315c2bd
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028372.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0028372.jpg,train,b42530a22925790e76eb371a1649dbfe
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000297.jpg,data/Split_clean\train\Melanoma\ISIC_0000297.jpg,train,116bfda5aa0ac16c24ae5c7a1e5e35a0
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031215.jpg,data/Split_clean\train\Vascular lesion\ISIC_0031215.jpg,train,e5e780c50733a7beb3d44e96cf330ec5
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025069.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025069.jpg,train,9416cab721c7fddd208c67e9dc836525
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Cv-1.png,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Cv-1.png,train,eb50a4bf30e5d82b84cb7f67e6348bed
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0024923.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0024923.jpg,val,7aed94e4a657767bf34974a27b0220f3
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031093.jpg,data/Split_clean\train\Vascular lesion\ISIC_0031093.jpg,train,3bb7196c67ded7f1bbd9707b544b5af2
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025680.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025680.jpg,train,e03e71d84224fd13aed672a65d706a05
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014593_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014593_downsampled.jpg,train,ec321949b4d56b0460e3167fd9549282
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014571_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014571_downsampled.jpg,train,6b2b793f57a06b2d5dd0f069651db4c3
+train,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0030143.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0030143.jpg,val,3c56cd692bfccb6a9e130f4864e0ed71
+train,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0029742.jpg,data/Split_clean\train\Vascular lesion\ISIC_0029742.jpg,val,526119c07df9e3c0367770340900cea2
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_1.jpg,data/Split_clean\train\Atopic Dermatitis\2_1.jpg,train,a2a20e55f1fdaf6700f142a9bd459817
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014823_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014823_downsampled.jpg,train,96b18afd27d3814dd37fd3589dd26c0e
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000019_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000019_downsampled.jpg,val,bf55a7353149cd1be60fc98fb9cccb08
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025250.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025250.jpg,train,6bb0c3b676054af69634966c10c1a220
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_13.jpg,data/Split_clean\train\Atopic Dermatitis\2_13.jpg,train,394430cb3a58f25834ec62bba5882bce
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000086_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000086_downsampled.jpg,train,5179513d284714552421ff4b5eb23841
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_ringworm-on-neck.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_ringworm-on-neck.jpg,train,278362ebafa76770083e29c22ecc3359
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0027188.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0027188.jpg,train,1029ffb36011ebfeccc3b74a63cc75ba
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_69.jpg,data/Split_clean\train\Atopic Dermatitis\1_69.jpg,train,aa551049cfa2b42ff57683d10e9f8d68
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014770_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014770_downsampled.jpg,train,1f304c3cabf24ed6d9038fc96aba7609
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000054_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000054_downsampled.jpg,train,f85565656d53d79ee3a874820ea4b1ba
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027930.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0027930.jpg,train,184a599bc699239a12b68f2e32bc1252
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112815.png,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112815.png,train,f933fa9be87d32966ad9fd2f573f9107
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014712_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014712_downsampled.jpg,train,70a37a584b8c1283bcf47bbf27fe4cff
+train,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0026313.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0026313.jpg,val,13088b986a7e35b45b948261a0e18c7b
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000032_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000032_downsampled.jpg,val,e237dc95c5e3b46908d32c0052311e7c
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000018_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000018_downsampled.jpg,train,307273c1abf6f4e001787ebddf80e15a
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000034_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000034_downsampled.jpg,val,a2e517afe9d0e653307cee7fa4a582bb
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000040_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000040_downsampled.jpg,train,6b3de5c6eaec0313057868214f7fccfe
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000093_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000093_downsampled.jpg,val,4ee2ef176a500b5690881790ed9dad4d
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0025780.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0025780.jpg,train,49c2aac942a021dd609b2e6aee31b9a3
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000061_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000061_downsampled.jpg,train,bf611481b6610a7b8234531a042e1bc2
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000445_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000445_downsampled.jpg,train,b52fda2f1c552a55ac712cfea4100938
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0025957.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0025957.jpg,train,9e5e7591db8ce4f4f8156c83937fdd60
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_12.jpg,data/Split_clean\train\Atopic Dermatitis\2_12.jpg,train,fbd2b43596a15d9a3eb2ae0380fa3658
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000434_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000434_downsampled.jpg,train,71387fbae2223c992146d2579d454e3d
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112600.png,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112600.png,train,b4cb42677f3dd7c7b25058b11d6ca3af
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0030770.jpg,data/Split_clean\train\Vascular lesion\ISIC_0030770.jpg,train,0a079c2856e191d660e2030c104bdebe
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000092_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000092_downsampled.jpg,train,7adface87e1d528ea031279b43263c33
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000484.jpg,data/Split_clean\train\Melanoma\ISIC_0000484.jpg,train,b933dbe381a8a3c2a2808faf0aa2d471
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000276.jpg,data/Split_clean\train\Melanoma\ISIC_0000276.jpg,train,357ca48c0acaf0f18710567adc9a345b
+train,Melanoma,data/Split_smol/val\Melanoma\ISIC_0000166.jpg,data/Split_clean\train\Melanoma\ISIC_0000166.jpg,val,8eb5e5cde2ed11aca913278e0460035e
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000102_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000102_downsampled.jpg,train,0a944b4da1b7e130aff7c8d5cc1bb6e6
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028158.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0028158.jpg,train,1357500e54d8aef1963861c5c1c65374
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000420_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000420_downsampled.jpg,train,519751739e3829b03c4eaa63ad6590d9
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025182.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025182.jpg,train,506de60d3b8d125711dfd7fb39bf72e7
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000105_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000105_downsampled.jpg,train,f094ba287cda7de48b5a7cfdcd56ed7b
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_68.jpg,data/Split_clean\train\Atopic Dermatitis\1_68.jpg,train,41ca7c2df1914e361d8216e812a716f6
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0015260_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0015260_downsampled.jpg,val,56003c0abc493a78ae556c1bed0fefbc
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014632_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014632_downsampled.jpg,train,980f02975ad479bc28197ff1d7aaf81d
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028816.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0028816.jpg,train,900ff6693ddf494834729bd85ac5d2bf
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014635_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014635_downsampled.jpg,train,ab29b24ad8f8c7f70f464c9b24365c1a
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031759.jpg,data/Split_clean\train\Vascular lesion\ISIC_0031759.jpg,train,cc54463ed0d69579c3a6b2b24314ac8b
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0030870.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0030870.jpg,train,1fbabb9f0b24b1fb4eaf2e17aa3c330c
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0028619.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0028619.jpg,train,d1dc5364522481963bcd1580bb142dd7
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0014627_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014627_downsampled.jpg,val,57edf6985d166b36f055ad18f94e447a
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014615_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014615_downsampled.jpg,train,5033345135b4e472467246f2bdc9d35a
+train,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0027216.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0027216.jpg,val,5cf3bd1e6f0d63cf39d4a45693a7f1af
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000016.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000016.jpg,val,bfbbe4795fe35f04bf007fa2245f9d27
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014574_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014574_downsampled.jpg,train,a6b856d1489f5240fcc48133e4fdbf52
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000073.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000073.jpg,train,5109b46d9f49257694c4610b398dfa82
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0027588.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0027588.jpg,train,37e2e804edb5b6f62a514abce3f1fc77
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000293.jpg,data/Split_clean\train\Melanoma\ISIC_0000293.jpg,train,ad3ec2806bff33eee0f26922a7e97e89
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0015170_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0015170_downsampled.jpg,val,6b2e2e8c1045c5cfe78bf848835cc7f8
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_35.jpg,data/Split_clean\train\Atopic Dermatitis\1_35.jpg,train,236502bee01bdb65d21a1b2f18cf2513
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Ringworm-The-identifying-ring-shaped-rash-2486729.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Ringworm-The-identifying-ring-shaped-rash-2486729.jpg,train,3e09ba61126d3f501dbd7d1155b577b0
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_F2.large.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_F2.large.jpg,train,5e10f87e67528f95368fc3f0d6a74ee6
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014648_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014648_downsampled.jpg,train,0f4d15ade5b59ca8ab873ff32b22626b
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026927.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026927.jpg,train,5f605275baf6afd3761eac3683955317
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0028517.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0028517.jpg,train,fe30c08df8b9fbc0cfeab2044c5f0c07
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0024553.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0024553.jpg,train,3658dab0b65394555f3a028d2aff1c2d
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0027708.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0027708.jpg,val,a230d150b7405b82f50bf7ba1a4ee687
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000130_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000130_downsampled.jpg,train,28b4d62f76c150a92ad0dfd938ee0241
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000017_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000017_downsampled.jpg,val,881c475dc5396985210cc9dc452c9b97
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027700.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0027700.jpg,train,c8a43bf836f739bff5252c39d830be29
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112100.png,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112100.png,train,4ef5308005e1d6cd362583f59b1807a1
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_ringworm_4x3.jpg.pagespeed.ce.XzSqpXITIx.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_ringworm_4x3.jpg.pagespeed.ce.XzSqpXITIx.jpg,train,0f52e3134633a2ac8bf517eea897bf84
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027084.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0027084.jpg,train,0cf41d6a517baee2a7981c5a236e3ded
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014611_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014611_downsampled.jpg,train,73a414b66a6ad1b70ea41d222e91dbb6
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028224.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0028224.jpg,train,722d534f70243d9283c4825d53b9ca69
+train,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0029824.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0029824.jpg,val,afafe531a429481d609b2a95edac79de
+train,Melanoma,data/Split_smol/val\Melanoma\ISIC_0009897.jpg,data/Split_clean\train\Melanoma\ISIC_0009897.jpg,val,1d79ac5e7678f0a02d328da45cf685e5
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014567_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014567_downsampled.jpg,train,6189eb99bba7f97107ca0d494231709f
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0028063.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0028063.jpg,train,ca4dd45a312e1231b5bcc71e6ae79661
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_19.jpg,data/Split_clean\train\Atopic Dermatitis\1_19.jpg,train,b895d9767884ca3f230d49a2eb674324
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031996.jpg,data/Split_clean\train\Vascular lesion\ISIC_0031996.jpg,train,c4395eb119f7bfb2fe7b7be4b75f3b1f
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0015044_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0015044_downsampled.jpg,train,92c2c1cc81f659e10599a1c7455b3ead
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0024662.jpg,data/Split_clean\train\Vascular lesion\ISIC_0024662.jpg,train,def4edb5d5c991c1aa3ee8c6f55bf38b
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028730.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0028730.jpg,train,19e70b486c5f7fc145e08d167c798ba6
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0029404.jpg,data/Split_clean\train\Vascular lesion\ISIC_0029404.jpg,train,d23de6779905cf801b2bb02ef1968abd
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0029973.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0029973.jpg,train,7aceacbc6af62b07994409d94242a91a
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000107_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000107_downsampled.jpg,train,ca78d5ab55ccb07307905357f368d19d
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0030606.jpg,data/Split_clean\train\Vascular lesion\ISIC_0030606.jpg,train,5c57aa092f642e4d8135cf5838fe7ff8
+train,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0029039.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0029039.jpg,val,8e174f3f5c9c9333bfef838d0662ddc1
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0026625.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0026625.jpg,train,521e517ffa2928ceba0eba842015ec4e
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025811.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025811.jpg,train,dc47897cda4f3357aae86fec34446dfd
+train,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0028820.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0028820.jpg,val,27de4161930103c16e17fa3ef5f77148
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0027829.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0027829.jpg,train,77279dff0cf7f4cdbbd2f73fbeb7f753
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0032138.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0032138.jpg,train,95c7f596e9f1eb0a3fdb84b7d670734d
+train,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0025154.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0025154.jpg,val,362c400a36c65ff964f4acec18bd4818
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014589_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014589_downsampled.jpg,train,c4d79a1b9c73f03e0b4e73fdd2183490
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000136_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000136_downsampled.jpg,train,b2091f175574c63f7a8fb705a3882bd9
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014595_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014595_downsampled.jpg,train,9d16b5b07a5e05bd7e9c7b5376c8a498
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031950.jpg,data/Split_clean\train\Vascular lesion\ISIC_0031950.jpg,train,25d90a4454e7af5abd6fca2788a83e7a
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0030956.jpg,data/Split_clean\train\Vascular lesion\ISIC_0030956.jpg,train,0956a8103dba896a3b55193a6e40b2d9
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000001.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000001.jpg,val,5dae68ba22f9442e0ea72aa7657c76b2
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000094_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000094_downsampled.jpg,train,41b28c98c68f5b70aa460948d77b7af1
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112827.png,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112827.png,train,da643c536dbbf471ab24ca7a4ff0a8ff
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0024913.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0024913.jpg,train,0aa4ddb4343242bf2dc4a2469ff98087
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_41.jpg,data/Split_clean\train\Atopic Dermatitis\1_41.jpg,train,94fc9a1bacf792673f43c3fdbfecf2b5
+train,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0026212.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0026212.jpg,val,f601b545295ae1b1495cc920bf757fcc
+train,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0027648.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0027648.jpg,val,414653e384e8392e6163be628fe3916b
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_S_1017_Pityriais_rosea_M2400164.max-600x600.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_S_1017_Pityriais_rosea_M2400164.max-600x600.jpg,train,87c3c361f3383fd752a9592e0d829cd8
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014578_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014578_downsampled.jpg,train,e77e0e9f643dea6798d89cf531024567
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000091_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000091_downsampled.jpg,train,f9f820c6c4d7740af87ef70d92fd7d48
+train,Melanoma,data/Split_smol/val\Melanoma\ISIC_0000172.jpg,data/Split_clean\train\Melanoma\ISIC_0000172.jpg,val,9a472229726d978da6cf178d0db9035d
+train,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0025807.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025807.jpg,val,0c87b20c6f5d38a85a178680a31af4e4
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028763.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0028763.jpg,train,78f36a4493788b847e9effc1a44eaf67
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000117_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000117_downsampled.jpg,train,4a5946b23913afb9a4de4f06ae48acda
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0029783.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0029783.jpg,train,6ff160858fde2a37ef54b2aeeb46e4d2
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000066.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000066.jpg,train,2266477b06e320dafe9ef0035d0822af
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_dermatomycosis-corporis-3.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_dermatomycosis-corporis-3.jpg,train,a646d9bb544ed7194245d4d99fdcc854
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026492.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026492.jpg,train,de5a5c0f54ce633620a87c0ce13b052c
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0029659.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0029659.jpg,train,f7be4d36dfc922da944ebb7334a88d99
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_48.jpg,data/Split_clean\train\Atopic Dermatitis\1_48.jpg,train,30495f4650f1828d225acc975b8cd820
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0025992.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0025992.jpg,train,1b3d0725cd7a6b80a1f56d6106357dc3
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025197.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025197.jpg,train,2281671a97cee3156cc58ac18d2047c3
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0029439.jpg,data/Split_clean\train\Vascular lesion\ISIC_0029439.jpg,train,4ddcc88eb3e44a6242d0e6234613716d
+train,Melanoma,data/Split_smol/val\Melanoma\ISIC_0000313.jpg,data/Split_clean\train\Melanoma\ISIC_0000313.jpg,val,cc56f81136f5db575c334fb0654abb1a
+train,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0029760.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0029760.jpg,val,32f4be56428168ae4f7ea9c962fdb535
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025577.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025577.jpg,train,6cf3df79f0cc5db3d2631dfe0ad500c7
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112140.png,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112140.png,train,e76b1a69b86d6fc4e5fc927d0cec82f3
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0025196.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025196.jpg,val,94d546436225b3d97f3595b48db26b25
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0027488.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0027488.jpg,train,061c8b4a5d61e9a2da9418f4d1916556
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027506.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0027506.jpg,train,4ff73ecccf22025bd028b9d26810722c
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014637_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014637_downsampled.jpg,train,447571079f9d734dee825a62a9cf520b
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_39.jpg,data/Split_clean\train\Atopic Dermatitis\1_39.jpg,train,f522cc46ea5f8f668045d20ae0936528
+train,Tinea Ringworm Candidiasis,data/Split_smol/val\Tinea Ringworm Candidiasis\aug_0_Fixed-Drug-Eruption_cdp-2013112112250982.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Fixed-Drug-Eruption_cdp-2013112112250982.jpg,val,c6ee03add7ce9b3ba571e3487d90a3bc
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0026905.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0026905.jpg,train,3b3c5f57fb6bfa63ef2e04c5386ee985
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000142_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000142_downsampled.jpg,train,255ef95847f62648a71b8cc61623032e
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0026848.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0026848.jpg,train,698af08876d9f04b126e10be34807f54
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027047.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0027047.jpg,train,1675be459d039ea9fd6d5a3d35bda000
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0028926.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0028926.jpg,train,610f7a4b3752b17d9713eeb27105779a
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0028370.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0028370.jpg,train,61340c8050102d9c65eafd5bf3fa2933
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0027903.jpg,data/Split_clean\train\Vascular lesion\ISIC_0027903.jpg,train,1e3e2876d9017dd851cd89e3e293823d
+train,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0027896.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0027896.jpg,val,6fb0f1a2460660d2d8b363e7711617e7
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000039_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000039_downsampled.jpg,train,aeb74aa950cf976755f8798b8531807f
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0029448.jpg,data/Split_clean\train\Vascular lesion\ISIC_0029448.jpg,train,c0b28d7f502802207743c43be4232469
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_26.jpg,data/Split_clean\train\Atopic Dermatitis\1_26.jpg,train,c83bcd23901d3ae6b3f77695346cd501
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0031123.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0031123.jpg,train,f0b2aab7c009fd7549efa9fb7b5e725a
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000100_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000100_downsampled.jpg,train,7665f3b7cd3ca910e7f208d8f896e2e4
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0024771.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0024771.jpg,train,99d90af8371187307b573e3912e7525c
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0032114.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0032114.jpg,train,5f73168397a56e191b52b774d8ecc9f6
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025539.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025539.jpg,train,11db158d908131d44ff0cf1c3669c5d7
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_14.jpg,data/Split_clean\train\Atopic Dermatitis\1_14.jpg,train,04ee99c7e4988cb71413c868d215fbe0
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014624_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014624_downsampled.jpg,train,f302b8447ab2b2c941c5d974ef73da37
+train,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0025825.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0025825.jpg,val,e725c4e995d0249a30219c71ece925dd
+train,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0028146.jpg,data/Split_clean\train\Vascular lesion\ISIC_0028146.jpg,val,33e17b4c90dc23a6b54a2ac3dba0cc6e
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0030244.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0030244.jpg,train,7427b63af27ded593cd52cc321497342
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000120_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000120_downsampled.jpg,train,8cbdb942f0ea53b337def7987a05d111
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000072.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000072.jpg,train,02f802aa3f6bd9e4894c387a59f22a10
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_15436_lores.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_15436_lores.jpg,train,cc3e0ad0dd8f19a1e6041411fc3ff4cb
+train,Melanoma,data/Split_smol/val\Melanoma\ISIC_0001100_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0001100_downsampled.jpg,val,3701af2a568b6d56a2dc7d2edeef39b4
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0025223.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0025223.jpg,train,62bff1cb8c7242a9bf4e0674bd43b289
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0024843.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0024843.jpg,val,0c686e30e6ab4a51b58d73994d34b465
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025599.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025599.jpg,train,aeec9a853afec798429666178dc233ad
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0029309.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0029309.jpg,train,bd9753212d1026342f594956e2d69bce
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0025953.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0025953.jpg,train,21085a8ff1fc014fd45a31ea365cc57d
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000311.jpg,data/Split_clean\train\Melanoma\ISIC_0000311.jpg,train,df114210ef689b10a31bee7146fdc395
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000062_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000062_downsampled.jpg,val,d73dedfbdd582e30f773c8eb3fcdbcca
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014642_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014642_downsampled.jpg,train,525a573976c83cd0f509cb5861fa0b67
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0027753.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0027753.jpg,val,164a1d5ea0a0011f80c33af2e3d5dedc
+train,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0026713.jpg,data/Split_clean\train\Vascular lesion\ISIC_0026713.jpg,val,dec415e94115781ccdeb3e55aae71c55
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000163.jpg,data/Split_clean\train\Melanoma\ISIC_0000163.jpg,train,d3a77219496451d1f2e2fbd8908f25c8
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000306.jpg,data/Split_clean\train\Melanoma\ISIC_0000306.jpg,train,e46e9f76dd1bc0591917557eb05ad4b2
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0025903.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0025903.jpg,train,ff5e9c97c57cabbd24b9adc8ed5a3e75
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_gr6.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_gr6.jpg,train,6e1b9593e17f38c3be56353958d166cf
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0027254.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0027254.jpg,train,8d99574c7f6a447565b8837df69cab7f
+train,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0027802.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0027802.jpg,val,c73468e9a21fe39feb01897e05e9919f
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_ringworm1.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_ringworm1.jpg,train,b48366c86419ef8cdab5d50c5ba252b3
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0030722.jpg,data/Split_clean\train\Vascular lesion\ISIC_0030722.jpg,train,07b0566070c4b0e4d7a87b33fcd19e7e
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014585_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014585_downsampled.jpg,train,a52631ba6dcda1bbcfb91d4891975a93
+train,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0025677.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025677.jpg,val,7cb37c4fa6ee4e9f6f33db85cc6de5b0
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031719.jpg,data/Split_clean\train\Vascular lesion\ISIC_0031719.jpg,train,b6be314884687e57d90b5d6138126a42
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014586_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014586_downsampled.jpg,train,a93ea6af146c4356922a40a1925eb5e1
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0031309.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0031309.jpg,train,ad300b374e27768360faa0e979f0e77b
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000395_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000395_downsampled.jpg,train,1abd57125d23d3a4c03f4282597d2691
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_83.jpg,data/Split_clean\train\Atopic Dermatitis\1_83.jpg,train,ae25c47a37770900a632f69aa612a5f0
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0029830.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0029830.jpg,train,428e0415e833d7f6d1c16daa81270fe8
+train,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0026254.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0026254.jpg,val,4647282a31fa377b4586fef0895295ff
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000098_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000098_downsampled.jpg,train,48d74ba78c1c7b823c7adb57aefb9948
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0031922.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0031922.jpg,train,c890dea1593fd3e68af4e1b1fe95800e
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000035_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000035_downsampled.jpg,train,8a3606c81fd1da59336e3b9ffb52c342
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031065.jpg,data/Split_clean\train\Vascular lesion\ISIC_0031065.jpg,train,b6b7951d23b13acf066268393b9419fb
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0029141.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0029141.jpg,train,2c3a04ea5d62801b9d73b456aaaa50b7
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000041_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000041_downsampled.jpg,train,79fc73ac453a7f5e9f2d65d04eb7689f
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_62.jpg,data/Split_clean\train\Atopic Dermatitis\1_62.jpg,train,fc9e6cc4140bed2752f4351f765722b7
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000141_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000141_downsampled.jpg,train,04fd8eb1f46aafcafa9735c440dbb186
+train,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0027452.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0027452.jpg,val,3d92c9d51951fe253b4995df772db4fb
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0025622.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0025622.jpg,train,538728466f2f59b30991052f65fc47c6
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0028790.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0028790.jpg,train,d04aea92db58fe5629d012fa594842d5
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_74.jpg,data/Split_clean\train\Atopic Dermatitis\1_74.jpg,train,111c326eee9bf98a8ce13156b4d955e4
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0031292.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0031292.jpg,train,16ecfb488e2a8cc06130650eb8f6e721
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0027256.jpg,data/Split_clean\train\Vascular lesion\ISIC_0027256.jpg,train,a9b5acb818d9d5de04e6444ddfbccdac
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000048_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000048_downsampled.jpg,train,428537186c0e356efc4403456cf5657d
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_11.jpg,data/Split_clean\train\Atopic Dermatitis\2_11.jpg,train,aa72b4d87ec2bec76195e63f319d9b8d
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026152.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026152.jpg,train,0d9d56de055b7f2edafaeb2e11dc7dad
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000059_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000059_downsampled.jpg,train,50c35cab543b2a9bb6411872f538922e
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0026471.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0026471.jpg,train,90dd553d4e0af9995ece2e0bbace3381
+train,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0028406.jpg,data/Split_clean\train\Vascular lesion\ISIC_0028406.jpg,val,22f4e7a19f4886ed8312fafcf3e047a2
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026388.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026388.jpg,train,695516ae77c748165212bbc0a49516b1
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0026068.jpg,data/Split_clean\train\Vascular lesion\ISIC_0026068.jpg,train,4647d802f739f835d439e339204f761a
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0030133.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0030133.jpg,train,6aadcd217aa54030f358a33b70c9166e
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000290.jpg,data/Split_clean\train\Melanoma\ISIC_0000290.jpg,train,613e68b24864c9c53d21eaf153db5cce
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0028314.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0028314.jpg,train,bf17f38e0c4093433dcdedb70f32613b
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0030830.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0030830.jpg,train,f3ab82f4315ed2c598a6fb31bfad1326
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0026393.jpg,data/Split_clean\train\Vascular lesion\ISIC_0026393.jpg,train,5317e9d9feb26622459d8eca108a1f9a
+train,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0031197.jpg,data/Split_clean\train\Vascular lesion\ISIC_0031197.jpg,val,65d5741f02c041f9e0cb2e72d3b9bbe9
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000099_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000099_downsampled.jpg,train,9d2adbcedb07e79bf87a2a4de3ae4a2c
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0029877.jpg,data/Split_clean\train\Vascular lesion\ISIC_0029877.jpg,train,f217d936ad2008e41d18bbc7b0da8144
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0024763.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0024763.jpg,train,8670ffc131caf448ceb030b9dda2364b
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000010.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000010.jpg,train,d93848e494f8e78f383aae81a18cf74b
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0014633_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014633_downsampled.jpg,val,3d1ca7b84ce1b8b17186f6aaa693ed36
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_44.jpg,data/Split_clean\train\Atopic Dermatitis\1_44.jpg,train,5cc2ba27b5feccea7c2239a93500ef73
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0024575.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0024575.jpg,train,f2818e3366ddf5ac5ba60a19b1ef8905
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0030655.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0030655.jpg,train,be6a885171be7b8dbecca5da7498764e
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000081_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000081_downsampled.jpg,train,7d5eb1e0928db44ad4815ea43de7bea5
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000176_downsampled.jpg,data/Split_clean\train\Melanoma\ISIC_0000176_downsampled.jpg,train,a9a10011b54b47af45fd8f821f610144
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0030070.jpg,data/Split_clean\train\Vascular lesion\ISIC_0030070.jpg,train,b8cb8fafd796a38551abb5e29784ddce
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_73.jpg,data/Split_clean\train\Atopic Dermatitis\1_73.jpg,train,5732ea5780669c86926d6f0c55d0da2a
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0031506.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0031506.jpg,train,6a90b596ad7d0ad8f42158584b14a202
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028499.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0028499.jpg,train,a1f95df9ce2284aa6af2382755dfc83b
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0014641_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014641_downsampled.jpg,val,237b0c08eba38f88b818272982c65d31
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_31.jpg,data/Split_clean\train\Atopic Dermatitis\1_31.jpg,train,9ef7f6331f9e6d9d8ec1b15bed3be53d
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014831_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014831_downsampled.jpg,train,29c6424b783ab842b5b336dcaae94ede
+train,Tinea Ringworm Candidiasis,data/Split_smol/val\Tinea Ringworm Candidiasis\aug_0_cs-Misdiagnosis-Cutaneous-Fungal-Infections-RM-63651.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_cs-Misdiagnosis-Cutaneous-Fungal-Infections-RM-63651.jpg,val,a02aefb565b2cb2d5c739e058847a2af
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014723_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014723_downsampled.jpg,train,77fd071b5005928657573a91f873ae78
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000129_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000129_downsampled.jpg,train,66d7fd5ea5c42142e64121987ec17151
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000287.jpg,data/Split_clean\train\Melanoma\ISIC_0000287.jpg,train,001811472ec3a2485d8ea3447e994f15
+train,Melanoma,data/Split_smol/val\Melanoma\ISIC_0000550.jpg,data/Split_clean\train\Melanoma\ISIC_0000550.jpg,val,8a39ad4d63e0a3988a4283f96befd9d3
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0027856.jpg,data/Split_clean\train\Vascular lesion\ISIC_0027856.jpg,train,7d059883307f678ef334806002ba7ef7
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0015220_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0015220_downsampled.jpg,val,9cdda274e73d7343517807c26818d619
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_21.jpg,data/Split_clean\train\Atopic Dermatitis\2_21.jpg,train,7ad0a64c2d2e4307955a0dbfdc7f8035
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0024800.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0024800.jpg,train,bbe4df5f9780d032549a562f7fe10f8d
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_59.jpg,data/Split_clean\train\Atopic Dermatitis\1_59.jpg,train,0348bd16f839cc7be36197684e87c814
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0024396.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0024396.jpg,train,fda54d671f02389278976f3c3d92ddcc
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027577.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0027577.jpg,train,290d5de39fc8d8904d099eb1aedea419
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0030825.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0030825.jpg,train,834069bab552dc6832c1b513ef43bd05
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0029840.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0029840.jpg,train,171f8245a7bfc813f74989ef18ffd705
+train,Tinea Ringworm Candidiasis,data/Split_smol/val\Tinea Ringworm Candidiasis\aug_0_f017-012-9780323244756-1.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_f017-012-9780323244756-1.jpg,val,7786ea1167686af32381665a10aad690
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000104_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000104_downsampled.jpg,train,b5e926b8d05d6ce424573b2d2450d59e
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0026693.jpg,data/Split_clean\train\Vascular lesion\ISIC_0026693.jpg,train,4c86b5d98ec1d0cd247ba120a2a236ef
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014634_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014634_downsampled.jpg,train,91415bbf2d23a42f47f596f50bfe8d12
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014650_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014650_downsampled.jpg,train,8a497bf03eb29b5cb36a0e1aa25e5a62
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014599_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014599_downsampled.jpg,train,a2ba1c67ea83d6b638e8fed3a173a384
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_32.jpg,data/Split_clean\train\Atopic Dermatitis\1_32.jpg,train,b6a80fcd3b7974789bf6c39143645f17
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_2.jpg,data/Split_clean\train\Atopic Dermatitis\2_2.jpg,train,8ec2834bbd2ff01fd6be358d4b5fcd5d
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025244.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025244.jpg,train,8e46caf1f562e4cef89fc335b6b2b030
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_afp20141115p702-f1.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_afp20141115p702-f1.jpg,train,6338b0a4264e9950a38e1303a3bf3c12
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0014617_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014617_downsampled.jpg,val,a6f41a3a21c23ad96d43d5c3cb7f82eb
+train,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0024973.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0024973.jpg,val,acb8da9c9e1e9651c732a040331333ed
+train,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000101_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000101_downsampled.jpg,val,f42d1b88be74023a3d9ee80bc6f8de18
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028381.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0028381.jpg,train,e81b68cbbfe281b45a67a696d7ea519d
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025596.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025596.jpg,train,1c9b65b495b9628a7dee32c1f65b58d8
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000307.jpg,data/Split_clean\train\Melanoma\ISIC_0000307.jpg,train,c4d354ecf5d348cc2011f9291a7820d8
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_36.jpg,data/Split_clean\train\Atopic Dermatitis\1_36.jpg,train,2f339580c09f4b963f52d19124d80e29
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0026349.jpg,data/Split_clean\train\Vascular lesion\ISIC_0026349.jpg,train,f7b2b0f86fb28c9b63526abaeef4a04a
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027678.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0027678.jpg,train,7e9389a575d8b802720e8b5a81c86494
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_22.jpg,data/Split_clean\train\Atopic Dermatitis\1_22.jpg,train,ec52d60c2c841942452ae34780ef65b1
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025319.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025319.jpg,train,c3d0e58fb4fed4485eea4642b7f32903
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_23.jpg,data/Split_clean\train\Atopic Dermatitis\2_23.jpg,train,555afae87f0288dbef0f33c858def78e
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0033422.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0033422.jpg,train,5c4b591d47cbad7b4b2da40698fc092e
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0027598.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0027598.jpg,train,f6e00a6ac9077e7cb7b8c99f0200784c
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000111_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000111_downsampled.jpg,train,5d1ff7b15c8874889f50e0ae1cd0bc12
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000278.jpg,data/Split_clean\train\Melanoma\ISIC_0000278.jpg,train,cdf830490ec214b308ff7a22d182a71d
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000294.jpg,data/Split_clean\train\Melanoma\ISIC_0000294.jpg,train,db4b9a21307375ba502487325102aee4
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0027008.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0027008.jpg,train,5ff22fbd84ecc766a084ef5f4def3695
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0030730.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0030730.jpg,train,8a2f039e667115b3c7da9006842b58a2
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000008.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000008.jpg,train,5490221ac84ea474e370c8910acba7b4
+train,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000064_downsampled.jpg,data/Split_clean\train\Melanocytic nevus\ISIC_0000064_downsampled.jpg,train,5530550491553202deee5a7552e4aa9f
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_84.jpg,data/Split_clean\train\Atopic Dermatitis\1_84.jpg,train,28eb2d41b8de937c956689e2085ad0aa
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0024562.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0024562.jpg,train,dbd7e265a401b1eeb3d55b15b3930690
+train,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0033005.jpg,data/Split_clean\train\Dermatofibroma\ISIC_0033005.jpg,train,f197ab7ffd3fecb826280e4ae2bdc924
+train,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0014649_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014649_downsampled.jpg,val,024fe0e5b6be0f38607f20e0decae68b
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025873.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025873.jpg,train,7cd046396d9c015db1e71c02d0b31247
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_30.jpg,data/Split_clean\train\Atopic Dermatitis\1_30.jpg,train,c6eafa63bd4522a98f6d976120bb385d
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_42.jpg,data/Split_clean\train\Atopic Dermatitis\1_42.jpg,train,a06345b02935b57ff947807b3edb36cb
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000160.jpg,data/Split_clean\train\Melanoma\ISIC_0000160.jpg,train,f5cd7c77ddb59b53f2a2539339d02b8b
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0032135.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0032135.jpg,train,c63ee39c3749c8da45ec5ada2b2ddf57
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\afp20030101p101-f1.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\afp20030101p101-f1.jpg,train,cb69d5113d766f49876f6d2c6bdf161d
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0026178.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026178.jpg,val,6f39f0edd83266e8234a87c8b459d592
+train,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0025029.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025029.jpg,val,378be1615e54d8ec4b2dbbd2a5336ae1
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0031040.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0031040.jpg,train,c38eb491fa5ae5c78acf27dbd4d3e37d
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0030877.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0030877.jpg,train,7e77bc57d3e234fd87929089d8184f6b
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025790.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025790.jpg,train,85362a48d33a3a9e27e7c25de61b2884
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_22.jpg,data/Split_clean\train\Atopic Dermatitis\2_22.jpg,train,060b6815abb6d5a199bc8d84739c4dc4
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_71.jpg,data/Split_clean\train\Atopic Dermatitis\1_71.jpg,train,a286db3f0306f80f674432eb6b4e4bc5
+train,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014602_downsampled.jpg,data/Split_clean\train\Benign keratosis\ISIC_0014602_downsampled.jpg,train,86c0cf870c2f01ee904dd31e418bad26
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_64.jpg,data/Split_clean\train\Atopic Dermatitis\1_64.jpg,train,fb59e4d09965feae37fd4154f3267a44
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028232.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0028232.jpg,train,c890c1b9676217da37aca40e108b7f56
+train,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025452.jpg,data/Split_clean\train\Vascular lesion\ISIC_0025452.jpg,train,dbc77cd30cdf07fa6c2cd55d6df4d099
+train,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0030463.jpg,data/Split_clean\train\Actinic keratosis\ISIC_0030463.jpg,train,5dd80e0ed38000a42183685a209e6100
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026549.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026549.jpg,train,25bf3715bc74939ad9ff9ba700a83904
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112621.png,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112621.png,train,15d65b09aa490b2f7e25f418f97801b4
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112538.png,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112538.png,train,f1157701023f10a25cfe440d070068c7
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025696.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0025696.jpg,train,d9ff5c04cc497f556b038c003492ed84
+train,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000295.jpg,data/Split_clean\train\Melanoma\ISIC_0000295.jpg,train,9dc3ada5189b81e1ed6e3ad16920087e
+train,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_maxresdefault.jpg,data/Split_clean\train\Tinea Ringworm Candidiasis\aug_0_maxresdefault.jpg,train,a526f6e7b03d85fd2b157bd3263c646d
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_19.jpg,data/Split_clean\train\Atopic Dermatitis\2_19.jpg,train,90da8eb2649665e0fea21607a93bb5d1
+train,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_79.jpg,data/Split_clean\train\Atopic Dermatitis\1_79.jpg,train,0b3e37db0fd495aef15678deaec7e143
+train,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026872.jpg,data/Split_clean\train\Squamous cell carcinoma\ISIC_0026872.jpg,train,b9f020661418972623be9173006a6eca
+val,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000006.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000006.jpg,train,ef672ec245535160a1fc67802cb38c92
+val,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000053_downsampled.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000053_downsampled.jpg,train,41cca36b303dc3fe4dcc9d1c4c20c10c
+val,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0026468.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0026468.jpg,val,047ff4944e9282fdda1215aaecdb0b87
+val,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000169.jpg,data/Split_clean\val\Melanoma\ISIC_0000169.jpg,train,233aad2932b064c71d7c02aae1aad643
+val,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025350.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0025350.jpg,train,58726c0e37f4fe0c47ecd162f7dfd656
+val,Tinea Ringworm Candidiasis,data/Split_smol/val\Tinea Ringworm Candidiasis\aug_0_f017-012-9780323244756.jpg,data/Split_clean\val\Tinea Ringworm Candidiasis\aug_0_f017-012-9780323244756.jpg,val,c1c912a535bc9db47cd04a5f9d515873
+val,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000165.jpg,data/Split_clean\val\Melanoma\ISIC_0000165.jpg,train,9ae859081afe50f8e03d22ed720e5c2f
+val,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0028431.jpg,data/Split_clean\val\Vascular lesion\ISIC_0028431.jpg,train,29e6192569b9ca378ddaafb5ee901401
+val,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0027650.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0027650.jpg,train,a58f5d8baecd91781691d3f86cf855ba
+val,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014628_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0014628_downsampled.jpg,train,663903b0eef239d29513f319f03fd9fd
+val,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014636_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0014636_downsampled.jpg,train,b65bf3a793ef79f08eb77d432b6557a4
+val,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0024372.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0024372.jpg,train,4c3f99b78b3d2ac9f81edf0cd491801c
+val,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Ringworm (7).jpg,data/Split_clean\val\Tinea Ringworm Candidiasis\aug_0_Ringworm (7).jpg,train,9f1975c12c1d9a130aff338779c3b978
+val,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000154_downsampled.jpg,data/Split_clean\val\Melanoma\ISIC_0000154_downsampled.jpg,train,73927cd817574f3292a98c924d9938f0
+val,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027767.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0027767.jpg,train,ba05da917078e62e363c56fd1963f18b
+val,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026992.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0026992.jpg,train,f541756ed4a84aef2f75cb07516a7548
+val,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000029_downsampled.jpg,data/Split_clean\val\Melanoma\ISIC_0000029_downsampled.jpg,train,62d8844b045fb4ae3f1b8d2396c3e862
+val,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0015113_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0015113_downsampled.jpg,train,161d2e4b406343f70625bfde1dbbaa87
+val,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0029900.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0029900.jpg,train,f1aacecacb2c6d50eeb9a80dc7276bff
+val,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0024706.jpg,data/Split_clean\val\Vascular lesion\ISIC_0024706.jpg,val,424dc7f8a20a745c9b07d8eb9c343bce
+val,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000145_downsampled.jpg,data/Split_clean\val\Melanoma\ISIC_0000145_downsampled.jpg,train,d9c1ec95e6d8e31afd7afd9d31349700
+val,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0026171.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0026171.jpg,train,07db859d44a1ecef39c22493b7dd3de0
+val,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000050_downsampled.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000050_downsampled.jpg,train,e13353a8fc3d716da8c8a5462cc8ff9b
+val,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_img200811101425_lg.jpg,data/Split_clean\val\Tinea Ringworm Candidiasis\aug_0_img200811101425_lg.jpg,train,98cb5067a09a4a1983ed29b37963c786
+val,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0027210.jpg,data/Split_clean\val\Vascular lesion\ISIC_0027210.jpg,train,be70732617464e4a03723bacd8091d96
+val,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0028854.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0028854.jpg,train,4ccf2a3b4649267b12f374223eda78cb
+val,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0029713.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0029713.jpg,train,a71fe5a788f3bda260aefcfba95f398e
+val,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000288.jpg,data/Split_clean\val\Melanoma\ISIC_0000288.jpg,train,c54d31fa241de132a43c25799b7090be
+val,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031901.jpg,data/Split_clean\val\Vascular lesion\ISIC_0031901.jpg,train,18eaa532ba0ca45bcd2122f93786c6ea
+val,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0024468.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0024468.jpg,train,771786422e61a88ae80100c8a65cefcb
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0029962.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0029962.jpg,train,e46a613d1bd80bd02f08b199d7126ee5
+val,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0027665.jpg,data/Split_clean\val\Vascular lesion\ISIC_0027665.jpg,train,708696fe5a6a188a1ffcb3fd2c30d4fc
+val,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_77.jpg,data/Split_clean\val\Atopic Dermatitis\1_77.jpg,train,683a9046d3ace7c264d706b7b8c47686
+val,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000126_downsampled.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000126_downsampled.jpg,train,03cac02cb45f44bb8e1af0daf6541240
+val,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000007.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000007.jpg,train,8cfe4ee7467cec784e54b6ac9729d8ae
+val,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031346.jpg,data/Split_clean\val\Vascular lesion\ISIC_0031346.jpg,train,ded7acfa5e607df62d82dd36716e311a
+val,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0027937.jpg,data/Split_clean\val\Vascular lesion\ISIC_0027937.jpg,train,83a353522ea544bd7fbaf04935ec7b0d
+val,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027178.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0027178.jpg,train,1eb5b274dc66d23bec2464686a2ce916
+val,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_29.jpg,data/Split_clean\val\Atopic Dermatitis\1_29.jpg,train,2ca80cc07f77ed10eda18eadc8b3b96e
+val,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000045_downsampled.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000045_downsampled.jpg,val,eaca36c41f68f5a40663b3c25075cb6d
+val,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0024522.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0024522.jpg,train,82ed3a814644402840c5a36d73cd7dc6
+val,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025425.jpg,data/Split_clean\val\Vascular lesion\ISIC_0025425.jpg,train,a8d0469ae82d7aebd401ee8bc74604ab
+val,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0031381.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0031381.jpg,train,64d5ef0a2c28430b11214ca38d0f8f71
+val,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026645.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0026645.jpg,train,5593a6f3389870fceeec3b4661f7988f
+val,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000030_downsampled.jpg,data/Split_clean\val\Melanoma\ISIC_0000030_downsampled.jpg,train,d7274e7443203d6930f65d6b7237edaa
+val,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_25.jpg,data/Split_clean\val\Atopic Dermatitis\2_25.jpg,train,a7087153f5d24fef1a81c00a896c21c4
+val,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000277.jpg,data/Split_clean\val\Melanoma\ISIC_0000277.jpg,train,d22b2577e176ecf0bec0ea047ac0d2a0
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0027107.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0027107.jpg,train,889094e771232e7289e711334938e565
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0030015.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0030015.jpg,train,8186687f33709c064e35bdd978c00ec3
+val,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0033991.jpg,data/Split_clean\val\Vascular lesion\ISIC_0033991.jpg,val,d2cc80ed03e3b43f84853cb1a17b513d
+val,Melanoma,data/Split_smol/val\Melanoma\ISIC_0010067.jpg,data/Split_clean\val\Melanoma\ISIC_0010067.jpg,val,ab9ab8521376cd8072f93f17a3a42de3
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0027727.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0027727.jpg,train,e77efe771b22b71b01f83ca3708b0294
+val,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0028188.jpg,data/Split_clean\val\Vascular lesion\ISIC_0028188.jpg,train,986a7ec799b04068406712ef5fe30acb
+val,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000088_downsampled.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000088_downsampled.jpg,train,53039a3a9ee3e604bf53dc25f5b97f0c
+val,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_4.jpg,data/Split_clean\val\Atopic Dermatitis\2_4.jpg,train,8683fed94887fac9af16f2aa5012fb14
+val,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0027522.jpg,data/Split_clean\val\Vascular lesion\ISIC_0027522.jpg,train,db1cf915054a429ccd8589403d9d9548
+val,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014618_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0014618_downsampled.jpg,train,5d2bf6afac5227dab9ebbd5685054c67
+val,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014607_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0014607_downsampled.jpg,train,47f225a54d894d776bc7cf5c58b363ce
+val,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014711_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0014711_downsampled.jpg,train,06f395c402f46907e8c750610735dcba
+val,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0024329.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0024329.jpg,train,259c1d09f3fd69c357d4cea415edb289
+val,Melanoma,data/Split_smol/val\Melanoma\ISIC_0000554.jpg,data/Split_clean\val\Melanoma\ISIC_0000554.jpg,val,1bbc2df6341ac0de86614a0b223e027c
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0029891.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0029891.jpg,train,a08265b9780391246ba9e4e2be31e5b1
+val,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014575_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0014575_downsampled.jpg,train,72f3c99c59111b1f020c3d1c93758d88
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0027745.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0027745.jpg,train,fa75879a04f37508bbe4f89960970716
+val,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0031228.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0031228.jpg,train,c6138666beec36d669aa0177a282ad56
+val,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014612_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0014612_downsampled.jpg,train,60c53af073e6dd154fd85dd607fc5dbc
+val,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0024463.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0024463.jpg,train,41cf6c0020413f7d1ce97889e6417fb1
+val,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_17.jpg,data/Split_clean\val\Atopic Dermatitis\2_17.jpg,train,c7a63a32e55f8c11da6a3563e774e521
+val,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0015038_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0015038_downsampled.jpg,val,6f85d2b9d4000079a178948e66eac3f9
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0025373.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0025373.jpg,train,bea8f2e30ca979c26ff81b5ac7d2748e
+val,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000127_downsampled.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000127_downsampled.jpg,train,b857489165e3b8e61253a6aa4170dee6
+val,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0027580.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0027580.jpg,val,09f54cb0340c81b10966c6cc46f8689f
+val,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_11046_2008_9101_Fig2_HTML.jpg,data/Split_clean\val\Tinea Ringworm Candidiasis\aug_0_11046_2008_9101_Fig2_HTML.jpg,train,2c8122768ec6d381345b535baee720ec
+val,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0024418.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0024418.jpg,train,70c85500fb8f41acebae55b91fe8fd3d
+val,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000164.jpg,data/Split_clean\val\Melanoma\ISIC_0000164.jpg,train,abf6f6d4b38b73cfdda14cbceb7c962f
+val,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000161.jpg,data/Split_clean\val\Melanoma\ISIC_0000161.jpg,train,7949dfda5ded367ba85f98bfdd30ab72
+val,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000067.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000067.jpg,train,6ac713f27b9574e1e41c2ad5acb6b4cb
+val,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0026163.jpg,data/Split_clean\val\Vascular lesion\ISIC_0026163.jpg,train,8488692afb6b2e63d8e6c83e55088000
+val,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000159.jpg,data/Split_clean\val\Melanoma\ISIC_0000159.jpg,train,39f743b0b7296aa46a5e9f7e3269d34c
+val,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_ringworm-2.png,data/Split_clean\val\Tinea Ringworm Candidiasis\aug_0_ringworm-2.png,train,f7cb5f3cf89b7fefa16dda635b2dccd2
+val,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_27.jpg,data/Split_clean\val\Atopic Dermatitis\2_27.jpg,train,bb0668763d1b1c4b56d16f9446245512
+val,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_ringworm (9).jpg,data/Split_clean\val\Tinea Ringworm Candidiasis\aug_0_ringworm (9).jpg,train,c761cda730e297545d2a640a167e31bc
+val,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014576_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0014576_downsampled.jpg,train,7d4780dadf2716ab402c27c7ce6310ed
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0031372.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0031372.jpg,train,fa17149e6ca22bba92e8426a837b3711
+val,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000038_downsampled.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000038_downsampled.jpg,val,e238448158a4bd7f56d2461501ba7eab
+val,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_0.jpg,data/Split_clean\val\Atopic Dermatitis\2_0.jpg,train,1b85d32c3178935e4fc8d8ca3edf9391
+val,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_17.jpg,data/Split_clean\val\Atopic Dermatitis\1_17.jpg,train,da23075497033c33918824f8c7bc1587
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0028346.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0028346.jpg,train,70d966e229773f2730d573e0d6b507c6
+val,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112636.png,data/Split_clean\val\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112636.png,train,ac4a2dd64deea124cf97004937414692
+val,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014592_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0014592_downsampled.jpg,train,603f0ba8baefa7ae1307db706897c017
+val,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000069.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000069.jpg,train,9430092253c15239107e15e18fbc7d34
+val,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026083.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0026083.jpg,train,a2296650b6bb335c1e40877479d1f914
+val,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0025712.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0025712.jpg,val,9687ab4a947b94c43b1e7d853729fa1f
+val,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0027888.jpg,data/Split_clean\val\Vascular lesion\ISIC_0027888.jpg,train,3d8d8e8f738dcf332fc52f47cfeed2da
+val,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0028558.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0028558.jpg,train,9a9b7a83a30db6d6ced3317d50f8e95c
+val,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_43.jpg,data/Split_clean\val\Atopic Dermatitis\1_43.jpg,train,b5be87d334222d2ef6885725b07e784f
+val,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0015108_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0015108_downsampled.jpg,val,90d5ac9ced07ab528b1882da3ced3775
+val,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_image.png,data/Split_clean\val\Tinea Ringworm Candidiasis\aug_0_image.png,train,5cbf262f462bca373b891333bf3342d7
+val,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014588_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0014588_downsampled.jpg,train,056b849cd1bbfd7b78805583912aa0ca
+val,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031955.jpg,data/Split_clean\val\Vascular lesion\ISIC_0031955.jpg,train,4692bed2f7298f33d94dc1f818ec57fd
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0024845.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0024845.jpg,train,9d6d2840661b7fc47f5583dcdd4ec020
+val,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000014.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000014.jpg,train,5acc1b90f95f6272086aee7d036e498d
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0030021.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0030021.jpg,train,c68aa8a6c79d9f309ac95fec7bfe156a
+val,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0028393.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0028393.jpg,train,47adf21228e58d946902010424583dd6
+val,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000009.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000009.jpg,train,a3f4b82d8b3cf8019d44df81d81afae0
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0025504.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0025504.jpg,train,a4bca3de718f226e702ab18b5b3eb901
+val,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000103_downsampled.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000103_downsampled.jpg,train,b5548f880bd892f3266bd4dddf97bc5b
+val,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025637.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0025637.jpg,train,32df21ee39e6d5140812994781dd70ad
+val,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031201.jpg,data/Split_clean\val\Vascular lesion\ISIC_0031201.jpg,train,03cb2381ef32eeaedd76186521c691f4
+val,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_18.jpg,data/Split_clean\val\Atopic Dermatitis\2_18.jpg,train,2cd29197d40b0cf376d028530696febf
+val,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_46.jpg,data/Split_clean\val\Atopic Dermatitis\1_46.jpg,train,4318656debf2b09f9d27c0c06686cdbc
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0026417.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0026417.jpg,train,77b78747385c0eb5deca5b7b30031340
+val,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0030036.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0030036.jpg,val,716f812008461208fa593ad28ead8d00
+val,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000052_downsampled.jpg,data/Split_clean\val\Melanocytic nevus\ISIC_0000052_downsampled.jpg,train,a3398b8214634abba73b0bfdeabd36ec
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0025302.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0025302.jpg,train,cc048a04023823c6d8049602bfa57504
+val,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Rid-of-Ringworm-HS001.jpg,data/Split_clean\val\Tinea Ringworm Candidiasis\aug_0_Rid-of-Ringworm-HS001.jpg,train,8b9713227bf886eecaefec8a93b6a434
+val,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0028990.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0028990.jpg,train,a14a6dc4bd9cc9668d5d3eb399864e88
+val,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0024450.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0024450.jpg,val,d68972def3ae35c2412f3962954fc03a
+val,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014597_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0014597_downsampled.jpg,train,1c36954092599f6a1a2ab7c85f5c35aa
+val,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025808.jpg,data/Split_clean\val\Squamous cell carcinoma\ISIC_0025808.jpg,train,54f6d532647686aad30a154e0f2db7bc
+val,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0027172.jpg,data/Split_clean\val\Actinic keratosis\ISIC_0027172.jpg,train,b6d8681d7c2044c47e510a212377e309
+val,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014626_downsampled.jpg,data/Split_clean\val\Benign keratosis\ISIC_0014626_downsampled.jpg,train,ecabc63ee9c93241aaa2aed4e822f4c7
+val,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0031429.jpg,data/Split_clean\val\Dermatofibroma\ISIC_0031429.jpg,train,6debc29b8f9aec31b634284e25cc0ebd
+val,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_15.jpg,data/Split_clean\val\Atopic Dermatitis\1_15.jpg,train,10a63d3a2c23f91ee6a929e28b4c50ae
+val,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000155_downsampled.jpg,data/Split_clean\val\Melanoma\ISIC_0000155_downsampled.jpg,train,d50f2271c3e3b95c27f1bea2a17a8310
+val,Melanoma,data/Split_smol/val\Melanoma\ISIC_0011135.jpg,data/Split_clean\val\Melanoma\ISIC_0011135.jpg,val,0d581a5cb17187e2e92a5ca0b6bf3b7e
+val,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_241-1.jpg,data/Split_clean\val\Tinea Ringworm Candidiasis\aug_0_241-1.jpg,train,4425f30337f468e43922ebb9f3bc2acf
+test,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000002.jpg,data/Split_clean\test\Melanoma\ISIC_0000002.jpg,train,c77cefd6ce0990e56c4109636ab8daa8
+test,Melanoma,data/Split_smol/val\Melanoma\ISIC_0000298.jpg,data/Split_clean\test\Melanoma\ISIC_0000298.jpg,val,12a22fbcdca85eccf3f23def3189964a
+test,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000131_downsampled.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000131_downsampled.jpg,train,dd7c70431c1ee0e32e7aa04c43bfd7f5
+test,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0028651.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0028651.jpg,train,24a58733604fcd296b43dac04c5652a4
+test,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0024330.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0024330.jpg,val,45d96ee9777bae1485f30e190e97ce42
+test,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0026857.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0026857.jpg,train,b1388d96e42b380440ec7b07fd7396e2
+test,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0026984.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0026984.jpg,val,5cfb8921bf0f26de96010240ffacc1f1
+test,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0027563.jpg,data/Split_clean\test\Vascular lesion\ISIC_0027563.jpg,train,9607dd19c0d998dd1582fb2452c22316
+test,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_47.jpg,data/Split_clean\test\Atopic Dermatitis\1_47.jpg,train,854243588861f472cda159e5e921ecb1
+test,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0029025.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0029025.jpg,val,70c9901bb417fd1c0a7af53916bedc49
+test,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0029608.jpg,data/Split_clean\test\Vascular lesion\ISIC_0029608.jpg,val,fe2f365df04d150d4119f6e2b72dc30b
+test,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0025771.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0025771.jpg,train,5247954e8a318043f79ebb42745522f2
+test,Melanoma,data/Split_smol/val\Melanoma\ISIC_0009918.jpg,data/Split_clean\test\Melanoma\ISIC_0009918.jpg,val,7737dbe01d82cfd13d8fa4784885b089
+test,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0030665.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0030665.jpg,train,938a17f6fb1975438e88fe799c998e40
+test,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0024517.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0024517.jpg,train,82fcda6f800c77ccf9d16dfed4344804
+test,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_6.jpg,data/Split_clean\test\Atopic Dermatitis\2_6.jpg,train,c55f9b25b0e966fbe3e2458352605c06
+test,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000087_downsampled.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000087_downsampled.jpg,train,a5ee871feb47729046e2d7aaecb94349
+test,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0024375.jpg,data/Split_clean\test\Vascular lesion\ISIC_0024375.jpg,val,96b8d88828b81ff030f6ad371f0c0a73
+test,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0028076.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0028076.jpg,train,e827c1e7619d8c8478a102a425391836
+test,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_B9780702044496000291_f029-001-9780702044496.jpg,data/Split_clean\test\Tinea Ringworm Candidiasis\aug_0_B9780702044496000291_f029-001-9780702044496.jpg,train,da3ad23383b11a1bde911a0fa0456928
+test,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_natural-treatment-Daad-khaj-khujli-ringworm-home-treatment-home-remedies-fungal-infection-treatment-symptom-pictures-diagnosis-hindi-gimtrend.blogspot.com.jpeg,data/Split_clean\test\Tinea Ringworm Candidiasis\aug_0_natural-treatment-Daad-khaj-khujli-ringworm-home-treatment-home-remedies-fungal-infection-treatment-symptom-pictures-diagnosis-hindi-gimtrend.blogspot.com.jpeg,train,dd55362d3aa458c8e21135e99b10db49
+test,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0029578.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0029578.jpg,val,4a6618c2d0cdeede05040469471fd154
+test,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0029130.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0029130.jpg,train,e8267b05996dec0966870395667f6c67
+test,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_58.jpg,data/Split_clean\test\Atopic Dermatitis\1_58.jpg,train,1c27946e2de3e956164a6fc22bd900a2
+test,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000063_downsampled.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000063_downsampled.jpg,train,e8604681ae21bb209a21b3c433d473ce
+test,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000011.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000011.jpg,train,e01312e28597f79f50cba8702780b2ca
+test,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_20.jpg,data/Split_clean\test\Atopic Dermatitis\1_20.jpg,train,6544d89fbac5a064033408c1236746b7
+test,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0024470.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0024470.jpg,train,902255b9eec85003c15b477ef70b3212
+test,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_66.jpg,data/Split_clean\test\Atopic Dermatitis\1_66.jpg,train,b782a994e574d71bf7afc113008172d7
+test,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0027795.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0027795.jpg,val,541c4b2f0ae15ba8862f5597beb5a894
+test,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000289.jpg,data/Split_clean\test\Melanoma\ISIC_0000289.jpg,train,438837197ec3cf1fadaf4e56ef5b5b53
+test,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0025980.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0025980.jpg,train,8241cb92bfe1e00f9a0a37ca6696578d
+test,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0029930.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0029930.jpg,train,bee31fffef2b53c61eb7a3e4731342e3
+test,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_IJD-62-227-g006.jpg,data/Split_clean\test\Tinea Ringworm Candidiasis\aug_0_IJD-62-227-g006.jpg,train,1dd7712db07797a0ab5b1d244fb2b717
+test,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0026789.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0026789.jpg,val,42146486cbab3b73a3a092b19cb11edf
+test,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0031735.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0031735.jpg,train,9f8afae2a7f9fcb9281498555900f4ba
+test,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0024475.jpg,data/Split_clean\test\Vascular lesion\ISIC_0024475.jpg,train,77a09f92cbc8fa6eb6dca995f3d55f57
+test,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000078_downsampled.jpg,data/Split_clean\test\Melanoma\ISIC_0000078_downsampled.jpg,train,267c4e7389369ed8ebcc6a2fb6d463b3
+test,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000025_downsampled.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000025_downsampled.jpg,val,ce2cfe091efca9af199d09132b2c0f70
+test,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0028659.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0028659.jpg,train,80dd95faae53f4220c975a2bcb53babb
+test,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0026981.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0026981.jpg,val,7e4c4f47b3599619d9b2d1ef377f1373
+test,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014652_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0014652_downsampled.jpg,train,0ff12dcbfe9333260752e179e2dfa99d
+test,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_55.jpg,data/Split_clean\test\Atopic Dermatitis\1_55.jpg,train,7daa6f5eb86fcb32a36e6f343607b916
+test,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014646_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0014646_downsampled.jpg,train,81a41baadb21ef005e0eb9656e8eecf4
+test,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025411.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0025411.jpg,train,58320320dd3ef5c1cee4c74e2f357fd8
+test,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000147_downsampled.jpg,data/Split_clean\test\Melanoma\ISIC_0000147_downsampled.jpg,train,cd2f36c4f7c48d7f16512dc7d9a2b1a5
+test,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_57.jpg,data/Split_clean\test\Atopic Dermatitis\1_57.jpg,train,fe6e0ee5e2af9506e286295768b2e593
+test,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000412_downsampled.jpg,data/Split_clean\test\Melanoma\ISIC_0000412_downsampled.jpg,train,1f7c463bb6aa12ba504203301324701e
+test,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025178.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0025178.jpg,train,79d352db77dd81b747827da9f03a780e
+test,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0027876.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0027876.jpg,train,d3adc470dfdd6f323790ef7977f6f8e4
+test,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0027626.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0027626.jpg,val,8d193b62609f8f19b04704e76dd73a80
+test,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000024_downsampled.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000024_downsampled.jpg,train,2901db6272f6392b342798f88a14f1b5
+test,Melanoma,data/Split_smol/val\Melanoma\ISIC_0010231.jpg,data/Split_clean\test\Melanoma\ISIC_0010231.jpg,val,073f3be3db8475d5cd6cbdb5452e374e
+test,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000004.jpg,data/Split_clean\test\Melanoma\ISIC_0000004.jpg,train,06850d96feff18398d6bfd2f273069d9
+test,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0026650.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0026650.jpg,val,367f9eb803bf76b437f8412d1f53ee31
+test,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014569_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0014569_downsampled.jpg,train,f8a1a3097519b99b38c5ef184745e6f5
+test,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000026_downsampled.jpg,data/Split_clean\test\Melanoma\ISIC_0000026_downsampled.jpg,train,6119b4096d6dd8a54c255a4114e7a631
+test,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0026709.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0026709.jpg,train,e0ec5da479269b666c4fb545e192833a
+test,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0027562.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0027562.jpg,train,cebc88c7f46f84933467ef316cf569cf
+test,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014638_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0014638_downsampled.jpg,train,31593eb9709925ffb0f6fb2daa92b96c
+test,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0025606.jpg,data/Split_clean\test\Vascular lesion\ISIC_0025606.jpg,train,a9ac2cc1912209cc4d4090c39dd48fb7
+test,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0025628.jpg,data/Split_clean\test\Vascular lesion\ISIC_0025628.jpg,val,1caf39a04d20ea784ac71b53373ad547
+test,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014647_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0014647_downsampled.jpg,train,249907ce723facb31317dcf4e10433c3
+test,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014568_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0014568_downsampled.jpg,train,b2b0cce36af038ac67c9367c178cb225
+test,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0024747.jpg,data/Split_clean\test\Vascular lesion\ISIC_0024747.jpg,val,4a134c1a7df1c906f689f2edf96df461
+test,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014581_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0014581_downsampled.jpg,train,33ce4c2414fd31ddbd782aae9a15f4ce
+test,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0029781.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0029781.jpg,val,521dd88e33e262e9bf175940436682f5
+test,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0026092.jpg,data/Split_clean\test\Vascular lesion\ISIC_0026092.jpg,train,bd20a734f4488af719e7a08def7e13c3
+test,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_18.jpg,data/Split_clean\test\Atopic Dermatitis\1_18.jpg,train,9b8b0dc739fc30cde04ffcb94caa7aee
+test,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014623_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0014623_downsampled.jpg,train,555e1327c4726956e58a5b8904e2a477
+test,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027529.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0027529.jpg,train,8472790f0a7b88a1a3c124e1a927d2f3
+test,Tinea Ringworm Candidiasis,data/Split_smol/val\Tinea Ringworm Candidiasis\aug_0_jock-itch-1024x683.jpeg,data/Split_clean\test\Tinea Ringworm Candidiasis\aug_0_jock-itch-1024x683.jpeg,val,7c3bc54456ae1286450a9ae3ab1e9f48
+test,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031706.jpg,data/Split_clean\test\Vascular lesion\ISIC_0031706.jpg,train,614eaeb73492b6bc8ac862195cf0274a
+test,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0024707.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0024707.jpg,train,348b4124898ceaee7ddb506c5f2e3bd6
+test,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_1200px-Oberflachlicher_Hautpilz.jpg,data/Split_clean\test\Tinea Ringworm Candidiasis\aug_0_1200px-Oberflachlicher_Hautpilz.jpg,train,6314c62e13c3b092a198d885f2ce1881
+test,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0028714.jpg,data/Split_clean\test\Vascular lesion\ISIC_0028714.jpg,val,3d07c1eaeb89acb10920760da4c11fd0
+test,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_21.jpg,data/Split_clean\test\Atopic Dermatitis\1_21.jpg,train,1ba95cf7fdf26970e44353efcf28480c
+test,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000027_downsampled.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000027_downsampled.jpg,train,8c0f55930986bb03d3ed95dceeeb7e91
+test,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014629_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0014629_downsampled.jpg,train,429719e5f8283ef847762709b2d4513c
+test,Dermatofibroma,data/Split_smol/val\Dermatofibroma\ISIC_0024994.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0024994.jpg,val,d309e66a54c7ecc73a7aa2f9620ac8e5
+test,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Ringworm-sm.jpg,data/Split_clean\test\Tinea Ringworm Candidiasis\aug_0_Ringworm-sm.jpg,train,dba9d3b770ef40a78fe8f3829e424aca
+test,Actinic keratosis,data/Split_smol/val\Actinic keratosis\ISIC_0026040.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0026040.jpg,val,9382ae66d06d4bd09a180e2f1d52b60e
+test,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014598_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0014598_downsampled.jpg,train,20d732a2fea69537161489b9ee562864
+test,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Ringworm-Titel.jpg,data/Split_clean\test\Tinea Ringworm Candidiasis\aug_0_Ringworm-Titel.jpg,train,e505d26d6c906eb3c2782c372ac78a26
+test,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000300.jpg,data/Split_clean\test\Melanoma\ISIC_0000300.jpg,train,db4a48ba0b91caedb1ef6cfb40300acd
+test,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0024669.jpg,data/Split_clean\test\Vascular lesion\ISIC_0024669.jpg,train,7148acfeb92b1a8ff5533ce1b38e81a0
+test,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027550.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0027550.jpg,train,515243a0ab2d39db5a2c46585a52b5af
+test,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000153_downsampled.jpg,data/Split_clean\test\Melanoma\ISIC_0000153_downsampled.jpg,train,12cd1a21474e7470c58a77312cb9a7d0
+test,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_24.jpg,data/Split_clean\test\Atopic Dermatitis\2_24.jpg,train,92d3d260ca9c2f70e5c62e06bd3dda57
+test,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0029514.jpg,data/Split_clean\test\Vascular lesion\ISIC_0029514.jpg,train,e6a65707af9329f1e6577b3f75147602
+test,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0026729.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0026729.jpg,train,42a5e6946add48922adab02f5743bff8
+test,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0014653_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0014653_downsampled.jpg,val,355da3344d26c24fc070ca3e01a7707c
+test,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112859.png,data/Split_clean\test\Tinea Ringworm Candidiasis\aug_0_Screenshot 2021-09-14 112859.png,train,a88de9ff16849d18dc63be1a0d1fe6dc
+test,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026100.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0026100.jpg,train,ebbb3a1691459551e62179bd3444362a
+test,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0027184.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0027184.jpg,train,6d29c9fad8a6d68ae18704ff9cef3acc
+test,Tinea Ringworm Candidiasis,data/Split_smol/val\Tinea Ringworm Candidiasis\aug_0_Cv.png,data/Split_clean\test\Tinea Ringworm Candidiasis\aug_0_Cv.png,val,3e80a318b4207fc825f4f62a2eb1d99f
+test,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0027118.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0027118.jpg,train,29b1797c3f66b285204c9e5837a339fc
+test,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000028_downsampled.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000028_downsampled.jpg,train,ff0c80c199957e813fbe9e637fdab81f
+test,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000020_downsampled.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000020_downsampled.jpg,val,4d456f839bc04aaf3c433ecbef937077
+test,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025089.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0025089.jpg,train,262bdb378fee26452b182334cbd23ea1
+test,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000116_downsampled.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000116_downsampled.jpg,train,6886d5995864e1321da35d53abcc32c3
+test,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026466.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0026466.jpg,train,bc8b80a0e3ecb4f6a2d9aa46cef1bf51
+test,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0031827.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0031827.jpg,train,4f6b8e6a59fb267daf84a8de1870b621
+test,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0028163.jpg,data/Split_clean\test\Vascular lesion\ISIC_0028163.jpg,val,7638083ed5c4dc11424f322fa5d2b815
+test,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000143_downsampled.jpg,data/Split_clean\test\Melanoma\ISIC_0000143_downsampled.jpg,train,886a8ca8758d53af17e7a72e1ec0f621
+test,Tinea Ringworm Candidiasis,data/Split_smol/train\Tinea Ringworm Candidiasis\aug_0_afp20030101p101-f1.jpg,data/Split_clean\test\Tinea Ringworm Candidiasis\aug_0_afp20030101p101-f1.jpg,train,9f3feb5ff26b77c1d6d0b6e89354f474
+test,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000112_downsampled.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000112_downsampled.jpg,train,da9c60ad372206f35658cb8ac794c335
+test,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014643_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0014643_downsampled.jpg,train,80e1529114e5713be1c8c410b8dd1d7d
+test,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000162.jpg,data/Split_clean\test\Melanoma\ISIC_0000162.jpg,train,a63de236d64bd587d930ce398e264c2e
+test,Vascular lesion,data/Split_smol/val\Vascular lesion\ISIC_0027983.jpg,data/Split_clean\test\Vascular lesion\ISIC_0027983.jpg,val,4ae94b7501b02ac909cebd7034a44c2c
+test,Melanocytic nevus,data/Split_smol/val\Melanocytic nevus\ISIC_0000057_downsampled.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000057_downsampled.jpg,val,dd3b224c52afd6c7e2010a3145af5e98
+test,Benign keratosis,data/Split_smol/val\Benign keratosis\ISIC_0014622_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0014622_downsampled.jpg,val,a5251a2be4da1eaf9328fb41ec3fbc31
+test,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000042_downsampled.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000042_downsampled.jpg,train,eb2de4524923d2783165334eb9873819
+test,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\1_25.jpg,data/Split_clean\test\Atopic Dermatitis\1_25.jpg,train,24a6aaec61bf9d24a9e5b345c522cf86
+test,Squamous cell carcinoma,data/Split_smol/val\Squamous cell carcinoma\ISIC_0025247.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0025247.jpg,val,608bbf8b1290240907d94fe4f1571d67
+test,Dermatofibroma,data/Split_smol/train\Dermatofibroma\ISIC_0031271.jpg,data/Split_clean\test\Dermatofibroma\ISIC_0031271.jpg,train,0d36a174aa836aa2dd238c9bd4e9b5fc
+test,Vascular lesion,data/Split_smol/train\Vascular lesion\ISIC_0031217.jpg,data/Split_clean\test\Vascular lesion\ISIC_0031217.jpg,train,80f65eb891df2c0b066a08d94b940eeb
+test,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000068.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000068.jpg,train,fb993956ad81355fa6781b3cfe247544
+test,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0014610_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0014610_downsampled.jpg,train,80bec7294df121d27dc7a07abf667ddc
+test,Melanoma,data/Split_smol/train\Melanoma\ISIC_0000511.jpg,data/Split_clean\test\Melanoma\ISIC_0000511.jpg,train,726bf619ea72797a6b78f674b5acb595
+test,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0025264.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0025264.jpg,train,03323ad3e9a70eb235fdd39d64ad01ee
+test,Squamous cell carcinoma,data/Split_smol/train\Squamous cell carcinoma\ISIC_0026319.jpg,data/Split_clean\test\Squamous cell carcinoma\ISIC_0026319.jpg,train,ef9bf2a8217d54e959123a3aa1adf174
+test,Melanocytic nevus,data/Split_smol/train\Melanocytic nevus\ISIC_0000110_downsampled.jpg,data/Split_clean\test\Melanocytic nevus\ISIC_0000110_downsampled.jpg,train,0b822d5779fa0db1f248daaf2ae58ff7
+test,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0031335.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0031335.jpg,train,1583b5cf1d45f4b9163618362e823fba
+test,Actinic keratosis,data/Split_smol/train\Actinic keratosis\ISIC_0029460.jpg,data/Split_clean\test\Actinic keratosis\ISIC_0029460.jpg,train,de7871d741aeb26ccad1207bf7c7f16f
+test,Atopic Dermatitis,data/Split_smol/train\Atopic Dermatitis\2_8.jpg,data/Split_clean\test\Atopic Dermatitis\2_8.jpg,train,8916fc814a298588a5184ff89efa2640
+test,Benign keratosis,data/Split_smol/train\Benign keratosis\ISIC_0015112_downsampled.jpg,data/Split_clean\test\Benign keratosis\ISIC_0015112_downsampled.jpg,train,4abced0754c2750b6bf134f52fd6a941
