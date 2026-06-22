@@ -1,0 +1,3 @@
+model,pretrained,finetune,input_size,batch_size,lr,optimizer,dropout,weight_decay,epochs,es_patience,num_workers,count_params,num_classes,best_val_accuracy,best_val_loss,best_val_macro_f1,best_train_accuracy,best_train_loss,best_epoch,best_test_accuracy,best_test_loss,best_test_macro_f1,mode
+resnet18,True,False,160,32,0.001,Adam,0.0,0.0001,25,6,0,4617,9,70.86614173228347,0.9114189743995667,0.7154450759905842,84.6938775510204,0.5301382918106882,11,81.10236220472441,0.659236952662468,0.8181596354455086,featext
+resnet18,True,True,160,32,0.0001,Adam,0.0,0.0001,25,6,0,11181129,9,77.95275590551181,0.6761099398136139,0.7935711516542069,100.0,0.007486838148906827,11,85.8267716535433,0.44345562160015106,0.8655976920682803,finetune
